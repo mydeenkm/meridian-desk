@@ -122,12 +122,12 @@ def main():
     golden_path = Path(GOLDEN_SET_PATH)
     dataset = json.loads(golden_path.read_text(encoding="utf-8"))
 
-    collections = ["policies_hybrid"]
+    collections = ["policies_rewrite"]
     scores = {col: [] for col in collections}
 
     for item in dataset:
         qid = item["id"]
-        question = item["question"]
+        question = item["rewritten_query"]
 
         for col in collections:
             chunks = item.get(f"generated_chunk_{col}")

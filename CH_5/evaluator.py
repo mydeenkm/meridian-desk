@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 from config import GOLDEN_SET_PATH, COLLECTION_NAME
 from ingestion import query_chunks
-from hybrid_search import hybrid_search
+from hybrid_search import hybrid_search, re_rank_search
 import re
 
 COLLECTION_NAME = "policies"
@@ -41,6 +41,18 @@ def evaluate_retrieval(collection_name: str,golden_path: Path = GOLDEN_SET_PATH,
                 question=item["question"],
                 top_k=top_k,
             )
+        elif collection_name in "policies_rerank":
+            retrieved = re_rank_search(
+                            collection_name=collection_name,
+                            question=item["question"],
+                            top_k=top_k,
+                        )
+        elif collection_name in "policies_rewrite":
+            retrieved = re_rank_search(
+                                        collection_name=collection_name,
+                                        question=item["rewritten_query"],
+                                        top_k=top_k,
+                                    )
         else:
             retrieved = query_chunks(
                             collection_name=collection_name,
@@ -75,7 +87,7 @@ def evaluate_retrieval(collection_name: str,golden_path: Path = GOLDEN_SET_PATH,
     overall_recall = sum(recalls) / len(recalls)
     overall_mrr = sum(mrrs) / len(mrrs)
 
-    print(f"\n=== Retrieval Baseline (top_k={top_k}, n={len(recalls)} in-scope queries) ===")
+    print(f"\n=== Retrieval {collection_name} (top_k={top_k}, n={len(recalls)} in-scope queries) ===")
     print(f"Overall Recall@{top_k} : {overall_recall:.4f}")
     print(f"Overall MRR          : {overall_mrr:.4f}\n")
 
@@ -94,4 +106,4 @@ def evaluate_retrieval(collection_name: str,golden_path: Path = GOLDEN_SET_PATH,
 
 
 if __name__ == "__main__":
-    evaluate_retrieval(collection_name='policies_hybrid')
+    evaluate_retrieval(collection_name='policies_rewrite')

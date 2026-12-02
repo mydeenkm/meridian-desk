@@ -2,11 +2,10 @@ import chromadb
 from sentence_transformers import SentenceTransformer
 from dotenv import load_dotenv
 import os
-from config import SCRIPT_DIR, POLICIES_PATH
+from config import SCRIPT_DIR
 from pathlib import Path
 import json
 import re
-from rank_bm25 import BM25Okapi
 
 
 
@@ -112,9 +111,10 @@ def query_chunks(collection_name: str, question: str, top_k: int = 2) -> list[di
     )
 
     query_vector = model.encode([question], normalize_embeddings=True).tolist()
-    if collection_name == "policies_hybrid":
+    if collection_name in ("policies_hybrid", "policies_rerank", "policies_rewrite"):
         results = collection.query(
             query_embeddings=query_vector,
+            n_results=collection.count(),
             include=["documents", "metadatas", "distances"]
         )
     else:
@@ -157,10 +157,12 @@ def ingest_documents(docs_dir: Path, collection_name: str = "policies") -> None:
     new_chunks = []
     for file_path in new_files:
         content = file_path.read_text(encoding="utf-8")
-        if collection_name== 'policies_sac' and collection_name== 'policies_hybrid':
-            parts = sac_chunk(content)
-        else:
+
+        if collection_name== 'policies':
             parts = chunk_text(content)
+        else:
+            parts = sac_chunk(content)
+
         for idx, part in enumerate(parts, start=1):
             new_chunks.append({
                 "id": f"{file_path.stem}_chunk_{idx:03d}",

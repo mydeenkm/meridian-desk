@@ -2,21 +2,52 @@ import random
 import sys
 import time
 from openai import APIConnectionError, APITimeoutError, OpenAI, RateLimitError
-from config import FALLBACK_PRICING_PER_1M, CHUNK_TEMPLATE, USER_PROMPT_TEMPLATE
+from config import FALLBACK_PRICING_PER_1M, CHUNK_TEMPLATE, USER_PROMPT_TEMPLATE, REWRITING_SYSTEM_PROMPT, REWRITING_USER_PROMPT_TEMPLATE
 from ingestion import query_chunks
-from hybrid_search import hybrid_search
+from hybrid_search import hybrid_search, re_rank_search
+import json
+from typing import Literal
+from pydantic import BaseModel, ValidationError
+
+
+class RewriteResult(BaseModel):
+    follow_up: Literal[0, 1]
+    question: str
+
+
+def build_user_prompt_rewritter(question: str, chat_history: list[dict]) -> str:
+    # Keep only the last 6 messages (3 turns) and strip any <context> blocks
+    history_lines = []
+    for msg in chat_history[-6:]:
+        role = msg.get("role", "user").capitalize()
+        content = msg.get("content", "").strip()
+        if msg.get("role") == "user" and "Question:" in content:
+            content = content.split("Question:", 1)[1].strip()
+        history_lines.append(f"{role}: {content}")
+
+    formatted_history = "\n".join(history_lines)
+    return REWRITING_USER_PROMPT_TEMPLATE.format(
+        chat_history=formatted_history,
+        question=question,
+    )
+
 
 def build_user_prompt(
     question: str,
     collection_name: str = "policies",
     top_k: int = 5,
+    matches: list[dict] | None = None,
     debug: bool = False,
 ) -> str:
     """Retrieves top-k chunks and constructs the user prompt using config templates."""
-    if collection_name == "policies_hybrid":
-        matches = hybrid_search(collection_name=collection_name, question=question, top_k=top_k)
-    else:
-        matches = query_chunks(collection_name=collection_name, question=question, top_k=top_k)
+
+    if matches is None:
+        if collection_name == "policies_hybrid":
+            matches = hybrid_search(collection_name=collection_name, question=question, top_k=top_k)
+        elif collection_name in ("policies_rerank", "policies_rewrite"):
+            matches = re_rank_search(collection_name=collection_name, question=question, top_k=top_k)
+        else:
+            matches = query_chunks(collection_name=collection_name, question=question, top_k=top_k)
     if not matches:
         if debug:
             print("\n[DEBUG] No chunks retrieved.")
@@ -26,8 +57,9 @@ def build_user_prompt(
         print("\n[DEBUG] Retrieved Chunks:")
         for idx, m in enumerate(matches, start=1):
             preview = m["text"].replace("\n", " ")[:100]
-            print(f"  {idx}. [{m['document_name']}#{m.get('chunk_index', idx)}] score={m['similarity']:.4f} | {preview}...")
-
+            score = m.get("rerank_score", m.get("rrf_score", m.get("similarity", 0.0)))
+            print(f"  {idx}. [{m['document_name']}#{m.get('chunk_index', idx)}] score={score:.4f} | {preview}...")
+            
     context_blocks = [
         CHUNK_TEMPLATE.format(
             filename=m["document_name"],
@@ -61,6 +93,7 @@ def ask_desk(
     question: str,
     temperature: float | None = 1,
     collection_name: str = 'policies',
+    matches: list[dict] | None = None,
     debug: bool = False,
 ) -> dict:
     max_attempts = 3
@@ -68,7 +101,7 @@ def ask_desk(
 
     messages.append({
         "role": "user",
-        "content": build_user_prompt(question=question, collection_name=collection_name, debug=debug),
+        "content": build_user_prompt(question=question, collection_name=collection_name, matches=matches, debug=debug),
     })
     print(messages)
     for attempt in range(1, max_attempts + 1):
@@ -118,3 +151,83 @@ def ask_desk(
         except Exception:
             messages.pop()
             raise
+
+
+
+def query_rewritter(
+    client: OpenAI,
+    model: str,
+    question: str,
+    chat_history: list[dict],
+    temperature: float | None = 1.0,
+    debug: bool = False,
+) -> dict:
+    # No history means it cannot be a follow-up
+    if not chat_history:
+        return {
+            "follow_up": 0,
+            "question": question,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "latency": 0.0,
+            "cost": 0.0,
+        }
+
+    max_attempts = 3
+    base_delay = 1.0
+
+    messages = [
+        {"role": "system", "content": REWRITING_SYSTEM_PROMPT},
+        {"role": "user", "content": build_user_prompt_rewritter(question, chat_history)},
+    ]
+
+    for attempt in range(1, max_attempts + 1):
+        start_time = time.perf_counter()
+        try:
+            response = client.chat.completions.create(
+                model=model,
+                messages=messages,
+                temperature=temperature,
+                response_format={"type": "json_object"},
+                timeout=30.0,
+            )
+            usage = response.usage
+            raw_reply = (response.choices[0].message.content or "").strip()
+            if raw_reply.startswith("```"):
+                lines = raw_reply.splitlines()
+                raw_reply = "\n".join(lines[1:-1] if lines[-1].strip() == "```" else lines[1:]).strip()
+
+            parsed = RewriteResult.model_validate(json.loads(raw_reply))
+
+            if debug:
+                print(f"[DEBUG] follow_up={parsed.follow_up} | query={parsed.question}")
+
+            return {
+                "follow_up": parsed.follow_up,
+                "question": parsed.question,
+                "input_tokens": getattr(usage, "prompt_tokens", 0) or 0,
+                "output_tokens": getattr(usage, "completion_tokens", 0) or 0,
+                "latency": time.perf_counter() - start_time,
+                "cost": estimate_cost(usage, model),
+            }
+
+        except (json.JSONDecodeError, ValidationError):
+            if attempt == max_attempts:
+                return {
+                    "follow_up": 0,
+                    "question": question,
+                    "input_tokens": 0,
+                    "output_tokens": 0,
+                    "latency": time.perf_counter() - start_time,
+                    "cost": 0.0,
+                }
+        except (RateLimitError, APITimeoutError, APIConnectionError) as exc:
+            if attempt == max_attempts:
+                raise RuntimeError(f"Query rewrite failed after {max_attempts} attempts: {exc}") from exc
+
+            sleep_time = base_delay * (2 ** (attempt - 1)) + random.uniform(0, 0.25)
+            print(
+                f"[Retry {attempt}/{max_attempts - 1}] {type(exc).__name__} — waiting {sleep_time:.2f}s...",
+                file=sys.stderr,
+            )
+            time.sleep(sleep_time)

@@ -1,7 +1,7 @@
 import re
 from rank_bm25 import BM25Okapi
 from ingestion import client, query_chunks  # import your Chroma client as well
-
+from reranker import compute_re_rank
 
 def tokenize(text: str) -> list[str]:
     return re.findall(r"[a-z0-9$-]+", text.lower())
@@ -77,3 +77,16 @@ def hybrid_search(collection_name: str, question: str, top_k: int = 2) -> list[d
 
     # 3. Combine with RRF and return final top_k
     return rrf_merge(ranks_vector, ranks_bm25, k=60, top_k=top_k)
+
+
+def re_rank_search(collection_name: str, question: str, top_k: int = 5) -> list[dict]:
+    hybrid_results = hybrid_search(collection_name, question, top_k=20)
+    print("hybrid_results:{}".format(len(hybrid_results)))
+    re_rank_results = compute_re_rank(
+        question=question,
+        hybrid_results=hybrid_results,
+        top_k=top_k,
+    )
+    print("re_rank_results:{}".format(len(re_rank_results)))
+    return re_rank_results
+

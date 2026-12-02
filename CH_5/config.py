@@ -72,3 +72,27 @@ Provided Chunks:
 Assistant's Answer:
 {generated_answer}
 """
+
+REWRITING_SYSTEM_PROMPT = """You are a search query rewriter for a B2B policy desk assistant.
+Analyze the Conversation History and the Current Question to decide whether the Current Question is a follow-up or a standalone question.
+
+Rules:
+1. If the Current Question depends on the Conversation History (uses pronouns like "it", "they", "that", or omits the policy topic/product like "What about for 50 units?"):
+   - Set "follow_up" to 1.
+   - Rephrase "question" into a clear, self-contained search query that includes the missing context so retrieval finds the right policy documents.
+2. If the Current Question is already complete and standalone:
+   - Set "follow_up" to 0.
+   - Return the Current Question unchanged in "question".
+3. Do NOT answer the question.
+
+Reply ONLY in valid JSON with no extra text:
+{
+  "follow_up": 0 or 1,
+  "question": "rewritten or original question"
+}"""
+
+REWRITING_USER_PROMPT_TEMPLATE = """Conversation History:
+{chat_history}
+
+Current Question:
+{question}"""

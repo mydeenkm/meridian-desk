@@ -44,7 +44,7 @@ def build_user_prompt(
     if matches is None:
         if collection_name == "policies_hybrid":
             matches = hybrid_search(collection_name=collection_name, question=question, top_k=top_k)
-        elif collection_name in ("policies_rerank", "policies_rewrite"):
+        elif collection_name in ("policies_rerank", "policies_rewrite", "policies_metadata"):
             matches = re_rank_search(collection_name=collection_name, question=question, top_k=top_k)
         else:
             matches = query_chunks(collection_name=collection_name, question=question, top_k=top_k)

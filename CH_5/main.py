@@ -33,7 +33,7 @@ def run_golden_set(
             messages.extend(chat_history)
 
         search_query = question
-        if collection_name == "policies_rewrite":
+        if collection_name in ("policies_rewrite", "policies_metadata"):
             rewrite = query_rewritter(
                 client=client,
                 model=model,
@@ -153,7 +153,7 @@ def main():
     )
     parser.add_argument(
         "--collection",
-        default="policies",
+        default="policies_rewrite",
         help="Chroma/vector collection name for eval",
     )
     parsed_args = parser.parse_args()

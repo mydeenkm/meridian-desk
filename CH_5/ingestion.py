@@ -75,6 +75,23 @@ def sac_chunk(text: str):
     subheadings = [f"{heading}\n\n{details}\n\n{s.strip()}" for s in sections[1:]]
     return subheadings
 
+def metadata_extraction(details):
+    metadata = {}
+    for part in details.split("|"):
+        clean_part = part.replace("**", "")
+        if ":" in clean_part:
+            key, value = clean_part.split(":", 1)  
+            metadata[key.strip()] = value.strip()
+    return metadata
+
+def sac_chunk_with_metadata(text: str):
+    sections = re.split(r"\n+(?=## )", text.strip())
+    heading, details = re.split(r"\n+", sections[0], maxsplit=1)
+    subheadings = [f"{heading}\n\n{details}\n\n{s.strip()}" for s in sections[1:]]
+
+    return subheadings, metadata_extraction(details=details)
+
+
 def store_chunks(collection_name: str, chunks: list[dict]) -> None:
     """
     Encodes and upserts document chunks into a ChromaDB collection.
@@ -93,11 +110,19 @@ def store_chunks(collection_name: str, chunks: list[dict]) -> None:
     texts = [c["text"] for c in chunks]
     chunk_embeddings = model.encode(texts, normalize_embeddings=True).tolist()
 
+    if collection_name == "policies_metadata":
+        metadata_keys = ("document_name", "document_id", "version", "effective_date", "owner")
+    else:
+        metadata_keys = ("document_name",)
+
     collection.upsert(
         ids=[c["id"] for c in chunks],
         embeddings=chunk_embeddings,
         documents=texts,
-        metadatas=[{"document_name": c["document_name"]} for c in chunks]
+        metadatas=[
+            {k: c[k] for k in metadata_keys if k in c and c[k] is not None}
+            for c in chunks
+        ],
     )
 
 
@@ -111,7 +136,7 @@ def query_chunks(collection_name: str, question: str, top_k: int = 2) -> list[di
     )
 
     query_vector = model.encode([question], normalize_embeddings=True).tolist()
-    if collection_name in ("policies_hybrid", "policies_rerank", "policies_rewrite"):
+    if collection_name in ("policies_hybrid", "policies_rerank", "policies_rewrite", "policies_metadata"):
         results = collection.query(
             query_embeddings=query_vector,
             n_results=collection.count(),
@@ -126,14 +151,17 @@ def query_chunks(collection_name: str, question: str, top_k: int = 2) -> list[di
 
     matches = []
     for i in range(len(results["ids"][0])):
-        matches.append({
+        match_data = {
             "rank": i + 1,
             "id": results["ids"][0][i],
             "document_name": results["metadatas"][0][i]["document_name"],
             "text": results["documents"][0][i],
             "similarity": round(1 - results["distances"][0][i], 4)
-        })
-
+        }
+        if collection_name == "policies_metadata":
+            match_data["effective_date"] = results["metadatas"][0][i]["effective_date"]
+            match_data["document_id"] = results["metadatas"][0][i]["document_id"]
+        matches.append(match_data)
     return matches
 
 
@@ -157,18 +185,32 @@ def ingest_documents(docs_dir: Path, collection_name: str = "policies") -> None:
     new_chunks = []
     for file_path in new_files:
         content = file_path.read_text(encoding="utf-8")
-
+        metadata= None
         if collection_name== 'policies':
             parts = chunk_text(content)
+        elif collection_name== 'policies_metadata':
+            parts, metadata = sac_chunk_with_metadata(content)
         else:
             parts = sac_chunk(content)
+        
 
         for idx, part in enumerate(parts, start=1):
-            new_chunks.append({
+            append_data = {
                 "id": f"{file_path.stem}_chunk_{idx:03d}",
-                "text": part,
+                "text": part.strip(),
                 "document_name": file_path.name,
-            })
+            }
+            
+            if collection_name == "policies_metadata" and metadata:
+                append_data.update({
+                    "document_id": metadata.get("Document ID", ""),
+                    "version": metadata.get("Version", ""),
+                    "effective_date": metadata.get("Effective date", ""),
+                    "owner": metadata.get("Owner", ""),
+                })
+                
+            new_chunks.append(append_data)
+
 
     store_chunks(collection_name=collection_name, chunks=new_chunks)
     print(f"[Ingest] Ingested {len(new_files)} new document(s) ({len(new_chunks)} chunks) into '{collection_name}'.")

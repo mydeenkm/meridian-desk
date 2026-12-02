@@ -47,7 +47,7 @@ def evaluate_retrieval(collection_name: str,golden_path: Path = GOLDEN_SET_PATH,
                             question=item["question"],
                             top_k=top_k,
                         )
-        elif collection_name in "policies_rewrite":
+        elif collection_name in ("policies_rewrite", "policies_metadata"):
             retrieved = re_rank_search(
                                         collection_name=collection_name,
                                         question=item["rewritten_query"],
@@ -106,4 +106,4 @@ def evaluate_retrieval(collection_name: str,golden_path: Path = GOLDEN_SET_PATH,
 
 
 if __name__ == "__main__":
-    evaluate_retrieval(collection_name='policies_rewrite')
+    evaluate_retrieval(collection_name='policies_metadata')

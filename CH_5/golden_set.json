@@ -261,6 +261,59 @@
       "total_tokens": 806,
       "cost_usd": 0.0,
       "latency_sec": 0.66
+    },
+    "generated_answer_policies_metadata": "Out-of-stock items ship 10 to 15 business days after the order date. [backorder-and-stock-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "backorder-and-stock-policy_chunk_001",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 1. Out-of-stock items\nItems with zero stock can be ordered and ship in **10 to 15 business days** after the order date.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9962
+      },
+      {
+        "rank": 2,
+        "id": "shipping-policy_chunk_001",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 1. Processing time\nIn-stock orders ship within **2 business days** of order placement. Hazardous goods add 3 business days (see POL-HAZ-01).",
+        "rrf_score": 0.029828,
+        "rerank_score": 0.1263
+      },
+      {
+        "rank": 3,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_001",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 1. Reporting window\nReport damaged, missing or incorrect items within **5 business days of delivery**, with the order number, SKU, quantity and photos of the item and packaging.",
+        "rrf_score": 0.028577,
+        "rerank_score": 0.0238
+      },
+      {
+        "rank": 4,
+        "id": "returns-policy-v2_chunk_001",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 1. Return window\nCustomers may return eligible items within **21 days of delivery**. Requests received after day 21 are not accepted.",
+        "rrf_score": 0.027418,
+        "rerank_score": 0.0224
+      },
+      {
+        "rank": 5,
+        "id": "special-orders-policy_chunk_002",
+        "document_name": "special-orders-policy.md",
+        "text": "# Special & Custom Orders Policy\n\n**Document ID:** POL-SPC-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Sales\n\n## 2. Terms\n- A **50% deposit** is required at order.\n- Lead time is quoted per order, typically 4 to 8 weeks.\n- Special orders are **non-cancellable** after deposit and **non-returnable**.",
+        "rrf_score": 0.024935,
+        "rerank_score": 0.0118
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly states the 10 to 15 business days timeframe for out-of-stock items as specified in the provided chunk backorder-and-stock-policy.md#1.",
+      "attempts": 1,
+      "prompt_tokens": 772,
+      "completion_tokens": 54,
+      "total_tokens": 826,
+      "cost_usd": 0.0,
+      "latency_sec": 0.83
     }
   },
   {
@@ -525,6 +578,59 @@
       "total_tokens": 831,
       "cost_usd": 0.0,
       "latency_sec": 0.3
+    },
+    "generated_answer_policies_metadata": "Meridian ships the available quantity and backorders the rest, unless the customer requests a single shipment. [backorder-and-stock-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "backorder-and-stock-policy_chunk_002",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 2. Partial quantities\nIf stock covers only part of an order line, MS ships the available quantity and backorders the rest, unless the customer asks for a single shipment.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9927
+      },
+      {
+        "rank": 2,
+        "id": "bulk-pricing-policy_chunk_002",
+        "document_name": "bulk-pricing-policy.md",
+        "text": "# Bulk Pricing Policy\n\n**Document ID:** POL-BLK-01 | **Version:** 1.2 | **Effective date:** 2026-04-01 | **Owner:** Sales\n\n## 2. Rules\n- Discounts must be requested on the order or quote; they are not applied automatically.\n- Bulk discounts cannot be combined with early-payment discounts.\n- Quantities above current stock are subject to the Backorder Policy (POL-BKO-01).\n- Quotes are valid for 15 days.",
+        "rrf_score": 0.031746,
+        "rerank_score": 0.0056
+      },
+      {
+        "rank": 3,
+        "id": "backorder-and-stock-policy_chunk_003",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 3. Stock figures\nStock levels in the catalog are updated daily and are not a reservation until the order is confirmed.",
+        "rrf_score": 0.031281,
+        "rerank_score": 0.0007
+      },
+      {
+        "rank": 4,
+        "id": "order-cancellation-policy_chunk_002",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 2. MS-initiated cancellations\nMS may cancel an order for credit hold (see POL-CRD-01), pricing errors, or discontinued stock. The customer is notified by email.",
+        "rrf_score": 0.030777,
+        "rerank_score": 0.0005
+      },
+      {
+        "rank": 5,
+        "id": "backorder-and-stock-policy_chunk_001",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 1. Out-of-stock items\nItems with zero stock can be ordered and ship in **10 to 15 business days** after the order date.",
+        "rrf_score": 0.029911,
+        "rerank_score": 0.0003
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer accurately reflects the policy in the provided chunk, noting that 'MS' (Meridian) ships available quantity and backorders the rest unless a single shipment is requested.",
+      "attempts": 1,
+      "prompt_tokens": 777,
+      "completion_tokens": 54,
+      "total_tokens": 831,
+      "cost_usd": 0.0,
+      "latency_sec": 0.4
     }
   },
   {
@@ -789,6 +895,59 @@
       "total_tokens": 855,
       "cost_usd": 0.0,
       "latency_sec": 0.3
+    },
+    "generated_answer_policies_metadata": "No. Verbal or undocumented pricing quotes are not honored in invoice disputes; a written quote reference is required. [billing-disputes-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "billing-disputes-policy_chunk_002",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 2. Pricing basis\nInvoices use the catalog unit price in effect on the order date, less any bulk discount agreed in writing. Verbal or undocumented quotes are not honored; a written quote reference is required.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9803
+      },
+      {
+        "rank": 2,
+        "id": "billing-disputes-policy_chunk_003",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 3. Resolution\n\n| Finding | Action |\n|---|---|\n| Customer overcharged | Credit memo for the difference |\n| Customer undercharged | Difference may be re-invoiced within 60 days |\n| No error found | Dispute closed with explanation |",
+        "rrf_score": 0.031281,
+        "rerank_score": 0.0112
+      },
+      {
+        "rank": 3,
+        "id": "billing-disputes-policy_chunk_001",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 1. Dispute window\nDisputes must be raised within **30 days of the invoice date**.",
+        "rrf_score": 0.032002,
+        "rerank_score": 0.0074
+      },
+      {
+        "rank": 4,
+        "id": "billing-disputes-policy_chunk_004",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 4. Payment during dispute\nUndisputed amounts remain due by the original due date.",
+        "rrf_score": 0.03055,
+        "rerank_score": 0.0038
+      },
+      {
+        "rank": 5,
+        "id": "support-and-escalation-policy_chunk_002",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 2. Escalation\n\n| Situation | Escalate to |\n|---|---|\n| Disputed amount over $5,000 | Finance Manager |\n| Damage or safety complaint | Quality Manager |\n| Repeated delivery failures | Logistics Manager |\n| Customer threatens to leave | Account Manager |",
+        "rrf_score": 0.02781,
+        "rerank_score": 0.0008
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly states that verbal quotes are not honored and a written reference is required, which is directly supported by the provided chunk billing-disputes-policy.md#1.",
+      "attempts": 1,
+      "prompt_tokens": 802,
+      "completion_tokens": 53,
+      "total_tokens": 855,
+      "cost_usd": 0.0,
+      "latency_sec": 0.33
     }
   },
   {
@@ -1053,6 +1212,59 @@
       "total_tokens": 923,
       "cost_usd": 0.0,
       "latency_sec": 0.41
+    },
+    "generated_answer_policies_metadata": "Bulk pricing quotes are valid for 15 days. [bulk-pricing-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "bulk-pricing-policy_chunk_002",
+        "document_name": "bulk-pricing-policy.md",
+        "text": "# Bulk Pricing Policy\n\n**Document ID:** POL-BLK-01 | **Version:** 1.2 | **Effective date:** 2026-04-01 | **Owner:** Sales\n\n## 2. Rules\n- Discounts must be requested on the order or quote; they are not applied automatically.\n- Bulk discounts cannot be combined with early-payment discounts.\n- Quantities above current stock are subject to the Backorder Policy (POL-BKO-01).\n- Quotes are valid for 15 days.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9847
+      },
+      {
+        "rank": 2,
+        "id": "bulk-pricing-policy_chunk_001",
+        "document_name": "bulk-pricing-policy.md",
+        "text": "# Bulk Pricing Policy\n\n**Document ID:** POL-BLK-01 | **Version:** 1.2 | **Effective date:** 2026-04-01 | **Owner:** Sales\n\n## 1. Quantity discounts\nDiscounts apply to the catalog unit price and are based on the quantity of a **single SKU on a single order**. Quantities of different SKUs are not combined.\n\n| Quantity of one SKU | Discount |\n|---|---|\n| 1 to 9 | 0% |\n| 10 to 24 | 3% |\n| 25 to 99 | 6% |\n| 100 to 249 | 10% |\n| 250 and over | Custom quote required |",
+        "rrf_score": 0.031754,
+        "rerank_score": 0.1013
+      },
+      {
+        "rank": 3,
+        "id": "billing-disputes-policy_chunk_002",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 2. Pricing basis\nInvoices use the catalog unit price in effect on the order date, less any bulk discount agreed in writing. Verbal or undocumented quotes are not honored; a written quote reference is required.",
+        "rrf_score": 0.032002,
+        "rerank_score": 0.0757
+      },
+      {
+        "rank": 4,
+        "id": "credit-terms-policy_chunk_004",
+        "document_name": "credit-terms-policy.md",
+        "text": "# Credit Terms Policy\n\n**Document ID:** POL-CRD-01 | **Version:** 2.0 | **Effective date:** 2026-01-01 | **Owner:** Finance\n\n## 4. Early payment\nA 2% discount applies if paid within 10 days of invoice date (not combinable with bulk discounts).",
+        "rrf_score": 0.029083,
+        "rerank_score": 0.0101
+      },
+      {
+        "rank": 5,
+        "id": "special-orders-policy_chunk_002",
+        "document_name": "special-orders-policy.md",
+        "text": "# Special & Custom Orders Policy\n\n**Document ID:** POL-SPC-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Sales\n\n## 2. Terms\n- A **50% deposit** is required at order.\n- Lead time is quoted per order, typically 4 to 8 weeks.\n- Special orders are **non-cancellable** after deposit and **non-returnable**.",
+        "rrf_score": 0.029083,
+        "rerank_score": 0.0063
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly states that quotes are valid for 15 days, which is explicitly supported by the rule in chunk [bulk-pricing-policy.md#1].",
+      "attempts": 1,
+      "prompt_tokens": 873,
+      "completion_tokens": 51,
+      "total_tokens": 924,
+      "cost_usd": 0.0,
+      "latency_sec": 0.27
     }
   },
   {
@@ -1317,6 +1529,59 @@
       "total_tokens": 864,
       "cost_usd": 0.0,
       "latency_sec": 0.25
+    },
+    "generated_answer_policies_metadata": "Finance takes 5 to 7 business days to review a credit application. [credit-terms-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "credit-terms-policy_chunk_002",
+        "document_name": "credit-terms-policy.md",
+        "text": "# Credit Terms Policy\n\n**Document ID:** POL-CRD-01 | **Version:** 2.0 | **Effective date:** 2026-01-01 | **Owner:** Finance\n\n## 2. Applications and increases\nSubmit a credit application to Finance. Reviews take **5 to 7 business days**. Increases require two years of on-time payment history for Tier C.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.995
+      },
+      {
+        "rank": 2,
+        "id": "billing-disputes-policy_chunk_003",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 3. Resolution\n\n| Finding | Action |\n|---|---|\n| Customer overcharged | Credit memo for the difference |\n| Customer undercharged | Difference may be re-invoiced within 60 days |\n| No error found | Dispute closed with explanation |",
+        "rrf_score": 0.030303,
+        "rerank_score": 0.0501
+      },
+      {
+        "rank": 3,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_002",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Resolution\n- Confirmed MS error or carrier damage: replacement or full credit, and MS pays return freight. No restocking fee.\n- Claims reported after 5 business days are reviewed case by case and are not guaranteed.",
+        "rrf_score": 0.025856,
+        "rerank_score": 0.041
+      },
+      {
+        "rank": 4,
+        "id": "credit-terms-policy_chunk_004",
+        "document_name": "credit-terms-policy.md",
+        "text": "# Credit Terms Policy\n\n**Document ID:** POL-CRD-01 | **Version:** 2.0 | **Effective date:** 2026-01-01 | **Owner:** Finance\n\n## 4. Early payment\nA 2% discount applies if paid within 10 days of invoice date (not combinable with bulk discounts).",
+        "rrf_score": 0.031258,
+        "rerank_score": 0.0318
+      },
+      {
+        "rank": 5,
+        "id": "credit-terms-policy_chunk_003",
+        "document_name": "credit-terms-policy.md",
+        "text": "# Credit Terms Policy\n\n**Document ID:** POL-CRD-01 | **Version:** 2.0 | **Effective date:** 2026-01-01 | **Owner:** Finance\n\n## 3. Late payment\nInvoices unpaid after the due date accrue a **1.5% monthly late fee**. Accounts more than 15 days past due are placed on credit hold, and open orders may be cancelled.",
+        "rrf_score": 0.03125,
+        "rerank_score": 0.0231
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly states that reviews take 5 to 7 business days, which is explicitly supported by the provided chunk credit-terms-policy.md#1.",
+      "attempts": 1,
+      "prompt_tokens": 793,
+      "completion_tokens": 50,
+      "total_tokens": 843,
+      "cost_usd": 0.0,
+      "latency_sec": 0.27
     }
   },
   {
@@ -1581,6 +1846,59 @@
       "total_tokens": 956,
       "cost_usd": 0.0,
       "latency_sec": 0.27
+    },
+    "generated_answer_policies_metadata": "Customers must report damaged or missing items within 5 business days of delivery. [damaged-or-incorrect-shipments-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_001",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 1. Reporting window\nReport damaged, missing or incorrect items within **5 business days of delivery**, with the order number, SKU, quantity and photos of the item and packaging.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9827
+      },
+      {
+        "rank": 2,
+        "id": "warranty-policy_chunk_002",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 2. Making a claim\n- Report the defect within **30 days of discovering it**, with the order number, SKU, quantity and photos.\n- Defective items are replaced or credited at MS's choice. Warranty claims are not \"returns\" and carry no restocking fee.\n- MS may request that failed items be sent back for inspection.",
+        "rrf_score": 0.032002,
+        "rerank_score": 0.421
+      },
+      {
+        "rank": 3,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_002",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Resolution\n- Confirmed MS error or carrier damage: replacement or full credit, and MS pays return freight. No restocking fee.\n- Claims reported after 5 business days are reviewed case by case and are not guaranteed.",
+        "rrf_score": 0.032002,
+        "rerank_score": 0.3823
+      },
+      {
+        "rank": 4,
+        "id": "returns-policy-v2_chunk_004",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 4. Process\n1. Contact support with the order number, SKU, quantity and reason.\n2. Support issues an RMA number. Returns without an RMA are refused at the dock.\n3. The customer pays return freight unless the return is due to an MS error.\n4. Credit is issued within 10 business days of the goods being received and inspected.",
+        "rrf_score": 0.028624,
+        "rerank_score": 0.0844
+      },
+      {
+        "rank": 5,
+        "id": "returns-policy-v2_chunk_001",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 1. Return window\nCustomers may return eligible items within **21 days of delivery**. Requests received after day 21 are not accepted.",
+        "rrf_score": 0.03031,
+        "rerank_score": 0.0808
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly states the 5 business day reporting window for damaged or missing items as specified in the provided chunk damaged-or-incorrect-shipments-policy.md#1.",
+      "attempts": 1,
+      "prompt_tokens": 856,
+      "completion_tokens": 53,
+      "total_tokens": 909,
+      "cost_usd": 0.0,
+      "latency_sec": 0.29
     }
   },
   {
@@ -1845,6 +2163,59 @@
       "total_tokens": 904,
       "cost_usd": 0.0,
       "latency_sec": 0.25
+    },
+    "generated_answer_policies_metadata": "No. Water-based degreasers are not classified as hazardous materials [hazardous-goods-policy.md#1].",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "hazardous-goods-policy_chunk_001",
+        "document_name": "hazardous-goods-policy.md",
+        "text": "# Hazardous Goods Policy\n\n**Document ID:** POL-HAZ-01 | **Version:** 1.4 | **Effective date:** 2026-01-15 | **Owner:** Compliance\n\n## 1. What counts as hazardous\nItems classified as hazardous materials (hazmat) under DOT rules. In the MS catalog this includes **solvent-based industrial degreasers**. Water-based degreasers are not hazmat.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9982
+      },
+      {
+        "rank": 2,
+        "id": "returns-policy-v2_chunk_003",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 3. Eligibility\n\n| Item type | Returnable? | Condition |\n|---|---|---|\n| Standard catalog items | Yes | Unused, original packaging |\n| PPE and Abrasives | Yes | Sealed and unopened only |\n| Hazardous goods (see POL-HAZ-01) | No | Not returnable under any circumstance |\n| Special / custom orders (see POL-SPC-01) | No | Not returnable |",
+        "rrf_score": 0.030077,
+        "rerank_score": 0.0046
+      },
+      {
+        "rank": 3,
+        "id": "hazardous-goods-policy_chunk_003",
+        "document_name": "hazardous-goods-policy.md",
+        "text": "# Hazardous Goods Policy\n\n**Document ID:** POL-HAZ-01 | **Version:** 1.4 | **Effective date:** 2026-01-15 | **Owner:** Compliance\n\n## 3. Returns\nHazardous goods are **not returnable**, opened or unopened.",
+        "rrf_score": 0.031754,
+        "rerank_score": 0.0009
+      },
+      {
+        "rank": 4,
+        "id": "hazardous-goods-policy_chunk_004",
+        "document_name": "hazardous-goods-policy.md",
+        "text": "# Hazardous Goods Policy\n\n**Document ID:** POL-HAZ-01 | **Version:** 1.4 | **Effective date:** 2026-01-15 | **Owner:** Compliance\n\n## 4. Documentation\nA Safety Data Sheet (SDS) is available on request and is included with every hazmat shipment.",
+        "rrf_score": 0.031498,
+        "rerank_score": 0.0009
+      },
+      {
+        "rank": 5,
+        "id": "hazardous-goods-policy_chunk_002",
+        "document_name": "hazardous-goods-policy.md",
+        "text": "# Hazardous Goods Policy\n\n**Document ID:** POL-HAZ-01 | **Version:** 1.4 | **Effective date:** 2026-01-15 | **Owner:** Compliance\n\n## 2. Shipping rules\n- Hazmat ships **ground only**. Air freight is never available.\n- A **$75 hazmat handling fee** applies per shipment.\n- Add **3 business days** to normal processing time.\n- Only the carriers below can move hazmat.\n\n| Carrier | Hazmat accepted |\n|---|---|\n| XPO Logistics | Yes |\n| Old Dominion | Yes |\n| FedEx Freight | No |\n| UPS Supply Chain | No |\n| Estes Express | No |",
+        "rrf_score": 0.031054,
+        "rerank_score": 0.0007
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The provided chunk explicitly states that water-based degreasers are not hazmat, which directly supports the assistant's answer.",
+      "attempts": 1,
+      "prompt_tokens": 871,
+      "completion_tokens": 43,
+      "total_tokens": 914,
+      "cost_usd": 0.0,
+      "latency_sec": 0.3
     }
   },
   {
@@ -2109,6 +2480,59 @@
       "total_tokens": 1015,
       "cost_usd": 0.0,
       "latency_sec": 0.29
+    },
+    "generated_answer_policies_metadata": "A 50% deposit is required when placing a special or custom order. [special-orders-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "special-orders-policy_chunk_002",
+        "document_name": "special-orders-policy.md",
+        "text": "# Special & Custom Orders Policy\n\n**Document ID:** POL-SPC-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Sales\n\n## 2. Terms\n- A **50% deposit** is required at order.\n- Lead time is quoted per order, typically 4 to 8 weeks.\n- Special orders are **non-cancellable** after deposit and **non-returnable**.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9853
+      },
+      {
+        "rank": 2,
+        "id": "special-orders-policy_chunk_001",
+        "document_name": "special-orders-policy.md",
+        "text": "# Special & Custom Orders Policy\n\n**Document ID:** POL-SPC-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Sales\n\n## 1. Definition\nA special order is any item not in the standard catalog or modified to customer specification.",
+        "rrf_score": 0.032258,
+        "rerank_score": 0.0349
+      },
+      {
+        "rank": 3,
+        "id": "returns-policy-v2_chunk_003",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 3. Eligibility\n\n| Item type | Returnable? | Condition |\n|---|---|---|\n| Standard catalog items | Yes | Unused, original packaging |\n| PPE and Abrasives | Yes | Sealed and unopened only |\n| Hazardous goods (see POL-HAZ-01) | No | Not returnable under any circumstance |\n| Special / custom orders (see POL-SPC-01) | No | Not returnable |",
+        "rrf_score": 0.03101,
+        "rerank_score": 0.0066
+      },
+      {
+        "rank": 4,
+        "id": "bulk-pricing-policy_chunk_001",
+        "document_name": "bulk-pricing-policy.md",
+        "text": "# Bulk Pricing Policy\n\n**Document ID:** POL-BLK-01 | **Version:** 1.2 | **Effective date:** 2026-04-01 | **Owner:** Sales\n\n## 1. Quantity discounts\nDiscounts apply to the catalog unit price and are based on the quantity of a **single SKU on a single order**. Quantities of different SKUs are not combined.\n\n| Quantity of one SKU | Discount |\n|---|---|\n| 1 to 9 | 0% |\n| 10 to 24 | 3% |\n| 25 to 99 | 6% |\n| 100 to 249 | 10% |\n| 250 and over | Custom quote required |",
+        "rrf_score": 0.030331,
+        "rerank_score": 0.0028
+      },
+      {
+        "rank": 5,
+        "id": "billing-disputes-policy_chunk_002",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 2. Pricing basis\nInvoices use the catalog unit price in effect on the order date, less any bulk discount agreed in writing. Verbal or undocumented quotes are not honored; a written quote reference is required.",
+        "rrf_score": 0.029206,
+        "rerank_score": 0.0006
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly states that a 50% deposit is required, which is explicitly supported by the provided chunk [special-orders-policy.md#1].",
+      "attempts": 1,
+      "prompt_tokens": 912,
+      "completion_tokens": 49,
+      "total_tokens": 961,
+      "cost_usd": 0.0,
+      "latency_sec": 0.27
     }
   },
   {
@@ -2373,6 +2797,59 @@
       "total_tokens": 988,
       "cost_usd": 0.0,
       "latency_sec": 4.36
+    },
+    "generated_answer_policies_metadata": "Customer Support is open Monday through Friday, 7:00 to 18:00 Central Time, and provides a first response to emails within 1 business day [support-and-escalation-policy.md#1].",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "support-and-escalation-policy_chunk_001",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 1. Hours and response times\nSupport is open Monday to Friday, 7:00 to 18:00 Central Time. Emails receive a first response within **1 business day**.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9875
+      },
+      {
+        "rank": 2,
+        "id": "order-cancellation-policy_chunk_001",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 1. Customer cancellations\n\n| Order status | Can the customer cancel? | Fee |\n|---|---|---|\n| Processing, within 24 hours of order | Yes | None |\n| Processing, after 24 hours | Yes, if not yet picked | 10% of order value |\n| Shipped | No | Use the Returns Policy after delivery |\n| Delivered | No | Use the Returns Policy |",
+        "rrf_score": 0.031025,
+        "rerank_score": 0.0124
+      },
+      {
+        "rank": 3,
+        "id": "returns-policy-v2_chunk_004",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 4. Process\n1. Contact support with the order number, SKU, quantity and reason.\n2. Support issues an RMA number. Returns without an RMA are refused at the dock.\n3. The customer pays return freight unless the return is due to an MS error.\n4. Credit is issued within 10 business days of the goods being received and inspected.",
+        "rrf_score": 0.030331,
+        "rerank_score": 0.0058
+      },
+      {
+        "rank": 4,
+        "id": "returns-policy-v2_chunk_001",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 1. Return window\nCustomers may return eligible items within **21 days of delivery**. Requests received after day 21 are not accepted.",
+        "rrf_score": 0.027584,
+        "rerank_score": 0.0038
+      },
+      {
+        "rank": 5,
+        "id": "support-and-escalation-policy_chunk_003",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 3. Identifying the customer\nAlways ask for the order number. If the customer cannot supply one, identify the order from the company name, products and approximate date.",
+        "rrf_score": 0.031025,
+        "rerank_score": 0.0027
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer accurately reflects the operating hours and email response time stated in the provided chunk support-and-escalation-policy.md#1.",
+      "attempts": 1,
+      "prompt_tokens": 879,
+      "completion_tokens": 45,
+      "total_tokens": 924,
+      "cost_usd": 0.0,
+      "latency_sec": 3.37
     }
   },
   {
@@ -2637,6 +3114,59 @@
       "total_tokens": 1057,
       "cost_usd": 0.0,
       "latency_sec": 8.53
+    },
+    "generated_answer_policies_metadata": "A customer has **30 days from the date they discover the defect** to report it under warranty. [warranty-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "warranty-policy_chunk_002",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 2. Making a claim\n- Report the defect within **30 days of discovering it**, with the order number, SKU, quantity and photos.\n- Defective items are replaced or credited at MS's choice. Warranty claims are not \"returns\" and carry no restocking fee.\n- MS may request that failed items be sent back for inspection.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.8548
+      },
+      {
+        "rank": 2,
+        "id": "warranty-policy_chunk_001",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 1. Coverage\nMS warrants that catalog products are free from manufacturing defects for the period shown below, counted from the delivery date.\n\n| Category | Warranty period | Notes |\n|---|---|---|\n| Valves & Fittings | 24 months | Excludes damage from incorrect media or pressure |\n| Electrical | 24 months | Must be installed by qualified personnel |\n| Hydraulics | 18 months | Seals and filter elements are consumables, 90 days |\n| Fasteners | 12 months | Manufacturing defects only |\n| Power & Hand Tools | 12 months | Excludes wear items such as blades and brushes |\n| Safety & PPE | 90 days | Defects only, not wear or misuse |\n| Abrasives | None | Consumable |\n| Facility & Janitorial | 90 days | Chemicals: shelf-life defects only |",
+        "rrf_score": 0.032258,
+        "rerank_score": 0.7364
+      },
+      {
+        "rank": 3,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_001",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 1. Reporting window\nReport damaged, missing or incorrect items within **5 business days of delivery**, with the order number, SKU, quantity and photos of the item and packaging.",
+        "rrf_score": 0.031258,
+        "rerank_score": 0.0614
+      },
+      {
+        "rank": 4,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_002",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Resolution\n- Confirmed MS error or carrier damage: replacement or full credit, and MS pays return freight. No restocking fee.\n- Claims reported after 5 business days are reviewed case by case and are not guaranteed.",
+        "rrf_score": 0.025934,
+        "rerank_score": 0.0305
+      },
+      {
+        "rank": 5,
+        "id": "billing-disputes-policy_chunk_003",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 3. Resolution\n\n| Finding | Action |\n|---|---|\n| Customer overcharged | Credit memo for the difference |\n| Customer undercharged | Difference may be re-invoiced within 60 days |\n| No error found | Dispute closed with explanation |",
+        "rrf_score": 0.025382,
+        "rerank_score": 0.0122
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly states the 30-day reporting window from discovery as specified in the provided warranty policy chunk.",
+      "attempts": 1,
+      "prompt_tokens": 1001,
+      "completion_tokens": 41,
+      "total_tokens": 1042,
+      "cost_usd": 0.0,
+      "latency_sec": 8.66
     }
   },
   {
@@ -2901,6 +3431,59 @@
       "total_tokens": 855,
       "cost_usd": 0.0,
       "latency_sec": 6.61
+    },
+    "generated_answer_policies_metadata": "The difference may be re-invoiced within 60 days. [billing-disputes-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "billing-disputes-policy_chunk_003",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 3. Resolution\n\n| Finding | Action |\n|---|---|\n| Customer overcharged | Credit memo for the difference |\n| Customer undercharged | Difference may be re-invoiced within 60 days |\n| No error found | Dispute closed with explanation |",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.904
+      },
+      {
+        "rank": 2,
+        "id": "billing-disputes-policy_chunk_002",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 2. Pricing basis\nInvoices use the catalog unit price in effect on the order date, less any bulk discount agreed in writing. Verbal or undocumented quotes are not honored; a written quote reference is required.",
+        "rrf_score": 0.029762,
+        "rerank_score": 0.0053
+      },
+      {
+        "rank": 3,
+        "id": "billing-disputes-policy_chunk_004",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 4. Payment during dispute\nUndisputed amounts remain due by the original due date.",
+        "rrf_score": 0.03125,
+        "rerank_score": 0.0049
+      },
+      {
+        "rank": 4,
+        "id": "billing-disputes-policy_chunk_001",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 1. Dispute window\nDisputes must be raised within **30 days of the invoice date**.",
+        "rrf_score": 0.032258,
+        "rerank_score": 0.0034
+      },
+      {
+        "rank": 5,
+        "id": "support-and-escalation-policy_chunk_002",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 2. Escalation\n\n| Situation | Escalate to |\n|---|---|\n| Disputed amount over $5,000 | Finance Manager |\n| Damage or safety complaint | Quality Manager |\n| Repeated delivery failures | Logistics Manager |\n| Customer threatens to leave | Account Manager |",
+        "rrf_score": 0.028043,
+        "rerank_score": 0.0026
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer directly quotes the action specified in the provided chunk for the scenario where a customer is undercharged.",
+      "attempts": 1,
+      "prompt_tokens": 796,
+      "completion_tokens": 40,
+      "total_tokens": 836,
+      "cost_usd": 0.0,
+      "latency_sec": 6.55
     }
   },
   {
@@ -3165,6 +3748,59 @@
       "total_tokens": 940,
       "cost_usd": 0.0,
       "latency_sec": 7.65
+    },
+    "generated_answer_policies_metadata": "An 18-month-old account is Tier B, with a maximum credit limit of $75,000 and Net 30 payment terms. [credit-terms-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "credit-terms-policy_chunk_001",
+        "document_name": "credit-terms-policy.md",
+        "text": "# Credit Terms Policy\n\n**Document ID:** POL-CRD-01 | **Version:** 2.0 | **Effective date:** 2026-01-01 | **Owner:** Finance\n\n## 1. Credit tiers\n\n| Tier | Account age | Maximum credit limit | Payment terms |\n|---|---|---|---|\n| A | Under 12 months | $25,000 | Net 30 |\n| B | 12 to 24 months | $75,000 | Net 30 |\n| C | Over 24 months | $150,000 | Net 45 |\n\nNet 60 and longer terms are not offered.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.7374
+      },
+      {
+        "rank": 2,
+        "id": "credit-terms-policy_chunk_003",
+        "document_name": "credit-terms-policy.md",
+        "text": "# Credit Terms Policy\n\n**Document ID:** POL-CRD-01 | **Version:** 2.0 | **Effective date:** 2026-01-01 | **Owner:** Finance\n\n## 3. Late payment\nInvoices unpaid after the due date accrue a **1.5% monthly late fee**. Accounts more than 15 days past due are placed on credit hold, and open orders may be cancelled.",
+        "rrf_score": 0.03125,
+        "rerank_score": 0.0056
+      },
+      {
+        "rank": 3,
+        "id": "credit-terms-policy_chunk_002",
+        "document_name": "credit-terms-policy.md",
+        "text": "# Credit Terms Policy\n\n**Document ID:** POL-CRD-01 | **Version:** 2.0 | **Effective date:** 2026-01-01 | **Owner:** Finance\n\n## 2. Applications and increases\nSubmit a credit application to Finance. Reviews take **5 to 7 business days**. Increases require two years of on-time payment history for Tier C.",
+        "rrf_score": 0.032258,
+        "rerank_score": 0.0037
+      },
+      {
+        "rank": 4,
+        "id": "credit-terms-policy_chunk_004",
+        "document_name": "credit-terms-policy.md",
+        "text": "# Credit Terms Policy\n\n**Document ID:** POL-CRD-01 | **Version:** 2.0 | **Effective date:** 2026-01-01 | **Owner:** Finance\n\n## 4. Early payment\nA 2% discount applies if paid within 10 days of invoice date (not combinable with bulk discounts).",
+        "rrf_score": 0.031025,
+        "rerank_score": 0.0029
+      },
+      {
+        "rank": 5,
+        "id": "billing-disputes-policy_chunk_003",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 3. Resolution\n\n| Finding | Action |\n|---|---|\n| Customer overcharged | Credit memo for the difference |\n| Customer undercharged | Difference may be re-invoiced within 60 days |\n| No error found | Dispute closed with explanation |",
+        "rrf_score": 0.028485,
+        "rerank_score": 0.0009
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly identifies that an 18-month-old account falls under Tier B (12 to 24 months) with a $75,000 limit and Net 30 terms, as stated in the provided chunk.",
+      "attempts": 1,
+      "prompt_tokens": 870,
+      "completion_tokens": 68,
+      "total_tokens": 938,
+      "cost_usd": 0.0,
+      "latency_sec": 7.64
     }
   },
   {
@@ -3429,6 +4065,59 @@
       "total_tokens": 927,
       "cost_usd": 0.0,
       "latency_sec": 7.67
+    },
+    "generated_answer_policies_metadata": "Only XPO Logistics and Old Dominion are allowed to transport hazmat shipments [hazardous-goods-policy.md#1].",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "hazardous-goods-policy_chunk_002",
+        "document_name": "hazardous-goods-policy.md",
+        "text": "# Hazardous Goods Policy\n\n**Document ID:** POL-HAZ-01 | **Version:** 1.4 | **Effective date:** 2026-01-15 | **Owner:** Compliance\n\n## 2. Shipping rules\n- Hazmat ships **ground only**. Air freight is never available.\n- A **$75 hazmat handling fee** applies per shipment.\n- Add **3 business days** to normal processing time.\n- Only the carriers below can move hazmat.\n\n| Carrier | Hazmat accepted |\n|---|---|\n| XPO Logistics | Yes |\n| Old Dominion | Yes |\n| FedEx Freight | No |\n| UPS Supply Chain | No |\n| Estes Express | No |",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9886
+      },
+      {
+        "rank": 2,
+        "id": "shipping-policy_chunk_002",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Carriers and transit\nMS ships with FedEx Freight, UPS Supply Chain, XPO Logistics, Old Dominion and Estes Express. Standard ground transit within the contiguous US is **3 to 7 business days** from the ship date. Expedited (2 business days) is available for a 25% freight surcharge.",
+        "rrf_score": 0.031754,
+        "rerank_score": 0.0265
+      },
+      {
+        "rank": 3,
+        "id": "hazardous-goods-policy_chunk_004",
+        "document_name": "hazardous-goods-policy.md",
+        "text": "# Hazardous Goods Policy\n\n**Document ID:** POL-HAZ-01 | **Version:** 1.4 | **Effective date:** 2026-01-15 | **Owner:** Compliance\n\n## 4. Documentation\nA Safety Data Sheet (SDS) is available on request and is included with every hazmat shipment.",
+        "rrf_score": 0.031258,
+        "rerank_score": 0.0105
+      },
+      {
+        "rank": 4,
+        "id": "hazardous-goods-policy_chunk_001",
+        "document_name": "hazardous-goods-policy.md",
+        "text": "# Hazardous Goods Policy\n\n**Document ID:** POL-HAZ-01 | **Version:** 1.4 | **Effective date:** 2026-01-15 | **Owner:** Compliance\n\n## 1. What counts as hazardous\nItems classified as hazardous materials (hazmat) under DOT rules. In the MS catalog this includes **solvent-based industrial degreasers**. Water-based degreasers are not hazmat.",
+        "rrf_score": 0.031754,
+        "rerank_score": 0.0078
+      },
+      {
+        "rank": 5,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_002",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Resolution\n- Confirmed MS error or carrier damage: replacement or full credit, and MS pays return freight. No restocking fee.\n- Claims reported after 5 business days are reviewed case by case and are not guaranteed.",
+        "rrf_score": 0.029437,
+        "rerank_score": 0.0008
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The provided chunk explicitly lists XPO Logistics and Old Dominion as the only carriers with 'Yes' for hazmat acceptance, while all others are marked 'No'.",
+      "attempts": 1,
+      "prompt_tokens": 870,
+      "completion_tokens": 52,
+      "total_tokens": 922,
+      "cost_usd": 0.0,
+      "latency_sec": 7.56
     }
   },
   {
@@ -3693,6 +4382,59 @@
       "total_tokens": 1036,
       "cost_usd": 0.0,
       "latency_sec": 8.62
+    },
+    "generated_answer_policies_metadata": "The standard ground freight charge for a $3,200 order before tax is a flat $120. [shipping-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "shipping-policy_chunk_003",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 3. Freight charges (standard ground)\n\n| Order value (before tax) | Freight charge |\n|---|---|\n| Under $1,000 | $65 flat |\n| $1,000 to $4,999.99 | $120 flat |\n| $5,000 and over | Free |",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.4953
+      },
+      {
+        "rank": 2,
+        "id": "shipping-policy_chunk_002",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Carriers and transit\nMS ships with FedEx Freight, UPS Supply Chain, XPO Logistics, Old Dominion and Estes Express. Standard ground transit within the contiguous US is **3 to 7 business days** from the ship date. Expedited (2 business days) is available for a 25% freight surcharge.",
+        "rrf_score": 0.031754,
+        "rerank_score": 0.0255
+      },
+      {
+        "rank": 3,
+        "id": "hazardous-goods-policy_chunk_002",
+        "document_name": "hazardous-goods-policy.md",
+        "text": "# Hazardous Goods Policy\n\n**Document ID:** POL-HAZ-01 | **Version:** 1.4 | **Effective date:** 2026-01-15 | **Owner:** Compliance\n\n## 2. Shipping rules\n- Hazmat ships **ground only**. Air freight is never available.\n- A **$75 hazmat handling fee** applies per shipment.\n- Add **3 business days** to normal processing time.\n- Only the carriers below can move hazmat.\n\n| Carrier | Hazmat accepted |\n|---|---|\n| XPO Logistics | Yes |\n| Old Dominion | Yes |\n| FedEx Freight | No |\n| UPS Supply Chain | No |\n| Estes Express | No |",
+        "rrf_score": 0.031025,
+        "rerank_score": 0.013
+      },
+      {
+        "rank": 4,
+        "id": "shipping-policy_chunk_005",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 5. Late shipments\nAn order is considered late only when it has not arrived after 7 business days from the ship date (ground). Freight charges are refunded only for late shipments or MS errors.",
+        "rrf_score": 0.031258,
+        "rerank_score": 0.0018
+      },
+      {
+        "rank": 5,
+        "id": "order-cancellation-policy_chunk_001",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 1. Customer cancellations\n\n| Order status | Can the customer cancel? | Fee |\n|---|---|---|\n| Processing, within 24 hours of order | Yes | None |\n| Processing, after 24 hours | Yes, if not yet picked | 10% of order value |\n| Shipped | No | Use the Returns Policy after delivery |\n| Delivered | No | Use the Returns Policy |",
+        "rrf_score": 0.026398,
+        "rerank_score": 0.0018
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The provided chunk [shipping-policy.md#1] explicitly states that orders between $1,000 and $4,999.99 incur a $120 flat freight charge, which covers the $3,200 order value.",
+      "attempts": 1,
+      "prompt_tokens": 964,
+      "completion_tokens": 72,
+      "total_tokens": 1036,
+      "cost_usd": 0.0,
+      "latency_sec": 8.43
     }
   },
   {
@@ -3957,6 +4699,59 @@
       "total_tokens": 921,
       "cost_usd": 0.0,
       "latency_sec": 7.54
+    },
+    "generated_answer_policies_metadata": "Escalate to the Finance Manager [support-and-escalation-policy.md#1].",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "support-and-escalation-policy_chunk_002",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 2. Escalation\n\n| Situation | Escalate to |\n|---|---|\n| Disputed amount over $5,000 | Finance Manager |\n| Damage or safety complaint | Quality Manager |\n| Repeated delivery failures | Logistics Manager |\n| Customer threatens to leave | Account Manager |",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9474
+      },
+      {
+        "rank": 2,
+        "id": "support-and-escalation-policy_chunk_003",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 3. Identifying the customer\nAlways ask for the order number. If the customer cannot supply one, identify the order from the company name, products and approximate date.",
+        "rrf_score": 0.030769,
+        "rerank_score": 0.0019
+      },
+      {
+        "rank": 3,
+        "id": "billing-disputes-policy_chunk_003",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 3. Resolution\n\n| Finding | Action |\n|---|---|\n| Customer overcharged | Credit memo for the difference |\n| Customer undercharged | Difference may be re-invoiced within 60 days |\n| No error found | Dispute closed with explanation |",
+        "rrf_score": 0.027757,
+        "rerank_score": 0.0018
+      },
+      {
+        "rank": 4,
+        "id": "support-and-escalation-policy_chunk_001",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 1. Hours and response times\nSupport is open Monday to Friday, 7:00 to 18:00 Central Time. Emails receive a first response within **1 business day**.",
+        "rrf_score": 0.03125,
+        "rerank_score": 0.0015
+      },
+      {
+        "rank": 5,
+        "id": "shipping-policy_chunk_003",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 3. Freight charges (standard ground)\n\n| Order value (before tax) | Freight charge |\n|---|---|\n| Under $1,000 | $65 flat |\n| $1,000 to $4,999.99 | $120 flat |\n| $5,000 and over | Free |",
+        "rrf_score": 0.027365,
+        "rerank_score": 0.0006
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The provided chunk [support-and-escalation-policy.md#1] explicitly states that a disputed amount over $5,000 should be escalated to the Finance Manager.",
+      "attempts": 1,
+      "prompt_tokens": 866,
+      "completion_tokens": 54,
+      "total_tokens": 920,
+      "cost_usd": 0.0,
+      "latency_sec": 6.78
     }
   },
   {
@@ -4221,6 +5016,59 @@
       "total_tokens": 1139,
       "cost_usd": 0.0,
       "latency_sec": 8.61
+    },
+    "generated_answer_policies_metadata": "Hydraulics have an 18-month warranty; consumable seals have a 90-day warranty. Both periods start on the delivery date. [warranty-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "warranty-policy_chunk_001",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 1. Coverage\nMS warrants that catalog products are free from manufacturing defects for the period shown below, counted from the delivery date.\n\n| Category | Warranty period | Notes |\n|---|---|---|\n| Valves & Fittings | 24 months | Excludes damage from incorrect media or pressure |\n| Electrical | 24 months | Must be installed by qualified personnel |\n| Hydraulics | 18 months | Seals and filter elements are consumables, 90 days |\n| Fasteners | 12 months | Manufacturing defects only |\n| Power & Hand Tools | 12 months | Excludes wear items such as blades and brushes |\n| Safety & PPE | 90 days | Defects only, not wear or misuse |\n| Abrasives | None | Consumable |\n| Facility & Janitorial | 90 days | Chemicals: shelf-life defects only |",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9619
+      },
+      {
+        "rank": 2,
+        "id": "warranty-policy_chunk_003",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 3. Exclusions\nMisuse, unauthorized modification, normal wear, and damage in transit (handled under POL-DMG-01).",
+        "rrf_score": 0.031258,
+        "rerank_score": 0.0013
+      },
+      {
+        "rank": 3,
+        "id": "warranty-policy_chunk_002",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 2. Making a claim\n- Report the defect within **30 days of discovering it**, with the order number, SKU, quantity and photos.\n- Defective items are replaced or credited at MS's choice. Warranty claims are not \"returns\" and carry no restocking fee.\n- MS may request that failed items be sent back for inspection.",
+        "rrf_score": 0.032258,
+        "rerank_score": 0.0012
+      },
+      {
+        "rank": 4,
+        "id": "returns-policy-v2_chunk_003",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 3. Eligibility\n\n| Item type | Returnable? | Condition |\n|---|---|---|\n| Standard catalog items | Yes | Unused, original packaging |\n| PPE and Abrasives | Yes | Sealed and unopened only |\n| Hazardous goods (see POL-HAZ-01) | No | Not returnable under any circumstance |\n| Special / custom orders (see POL-SPC-01) | No | Not returnable |",
+        "rrf_score": 0.025914,
+        "rerank_score": 0.0005
+      },
+      {
+        "rank": 5,
+        "id": "returns-policy-v2_chunk_004",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 4. Process\n1. Contact support with the order number, SKU, quantity and reason.\n2. Support issues an RMA number. Returns without an RMA are refused at the dock.\n3. The customer pays return freight unless the return is due to an MS error.\n4. Credit is issued within 10 business days of the goods being received and inspected.",
+        "rrf_score": 0.029877,
+        "rerank_score": 0.0003
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly identifies the 18-month warranty for Hydraulics and the 90-day warranty for consumable seals (specifically seals and filter elements) as stated in the provided table, and correctly notes that the period is counted from the delivery date.",
+      "attempts": 1,
+      "prompt_tokens": 1057,
+      "completion_tokens": 72,
+      "total_tokens": 1129,
+      "cost_usd": 0.0,
+      "latency_sec": 9.71
     }
   },
   {
@@ -4489,6 +5337,59 @@
       "total_tokens": 1005,
       "cost_usd": 0.0,
       "latency_sec": 8.58
+    },
+    "generated_answer_policies_metadata": "No. The 2% early-payment discount cannot be combined with the 10% bulk discount. [credit-terms-policy.md#1] [bulk-pricing-policy.md#2]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "credit-terms-policy_chunk_004",
+        "document_name": "credit-terms-policy.md",
+        "text": "# Credit Terms Policy\n\n**Document ID:** POL-CRD-01 | **Version:** 2.0 | **Effective date:** 2026-01-01 | **Owner:** Finance\n\n## 4. Early payment\nA 2% discount applies if paid within 10 days of invoice date (not combinable with bulk discounts).",
+        "rrf_score": 0.032266,
+        "rerank_score": 0.9768
+      },
+      {
+        "rank": 2,
+        "id": "bulk-pricing-policy_chunk_002",
+        "document_name": "bulk-pricing-policy.md",
+        "text": "# Bulk Pricing Policy\n\n**Document ID:** POL-BLK-01 | **Version:** 1.2 | **Effective date:** 2026-04-01 | **Owner:** Sales\n\n## 2. Rules\n- Discounts must be requested on the order or quote; they are not applied automatically.\n- Bulk discounts cannot be combined with early-payment discounts.\n- Quantities above current stock are subject to the Backorder Policy (POL-BKO-01).\n- Quotes are valid for 15 days.",
+        "rrf_score": 0.031754,
+        "rerank_score": 0.9506
+      },
+      {
+        "rank": 3,
+        "id": "bulk-pricing-policy_chunk_001",
+        "document_name": "bulk-pricing-policy.md",
+        "text": "# Bulk Pricing Policy\n\n**Document ID:** POL-BLK-01 | **Version:** 1.2 | **Effective date:** 2026-04-01 | **Owner:** Sales\n\n## 1. Quantity discounts\nDiscounts apply to the catalog unit price and are based on the quantity of a **single SKU on a single order**. Quantities of different SKUs are not combined.\n\n| Quantity of one SKU | Discount |\n|---|---|\n| 1 to 9 | 0% |\n| 10 to 24 | 3% |\n| 25 to 99 | 6% |\n| 100 to 249 | 10% |\n| 250 and over | Custom quote required |",
+        "rrf_score": 0.032522,
+        "rerank_score": 0.1118
+      },
+      {
+        "rank": 4,
+        "id": "billing-disputes-policy_chunk_002",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 2. Pricing basis\nInvoices use the catalog unit price in effect on the order date, less any bulk discount agreed in writing. Verbal or undocumented quotes are not honored; a written quote reference is required.",
+        "rrf_score": 0.031498,
+        "rerank_score": 0.004
+      },
+      {
+        "rank": 5,
+        "id": "order-cancellation-policy_chunk_001",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 1. Customer cancellations\n\n| Order status | Can the customer cancel? | Fee |\n|---|---|---|\n| Processing, within 24 hours of order | Yes | None |\n| Processing, after 24 hours | Yes, if not yet picked | 10% of order value |\n| Shipped | No | Use the Returns Policy after delivery |\n| Delivered | No | Use the Returns Policy |",
+        "rrf_score": 0.030536,
+        "rerank_score": 0.0023
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly states that the discounts cannot be combined, which is explicitly supported by the provided chunks stating 'not combinable with bulk discounts' and 'Bulk discounts cannot be combined with early-payment discounts'.",
+      "attempts": 1,
+      "prompt_tokens": 945,
+      "completion_tokens": 60,
+      "total_tokens": 1005,
+      "cost_usd": 0.0,
+      "latency_sec": 7.61
     }
   },
   {
@@ -4757,6 +5658,59 @@
       "total_tokens": 990,
       "cost_usd": 0.0,
       "latency_sec": 7.58
+    },
+    "generated_answer_policies_metadata": "An in-stock hazmat order ships within 5 business days of order placement, and a $75 hazmat handling fee applies per shipment. [shipping-policy.md#1] [hazardous-goods-policy.md#2]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "shipping-policy_chunk_001",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 1. Processing time\nIn-stock orders ship within **2 business days** of order placement. Hazardous goods add 3 business days (see POL-HAZ-01).",
+        "rrf_score": 0.030835,
+        "rerank_score": 0.8374
+      },
+      {
+        "rank": 2,
+        "id": "hazardous-goods-policy_chunk_002",
+        "document_name": "hazardous-goods-policy.md",
+        "text": "# Hazardous Goods Policy\n\n**Document ID:** POL-HAZ-01 | **Version:** 1.4 | **Effective date:** 2026-01-15 | **Owner:** Compliance\n\n## 2. Shipping rules\n- Hazmat ships **ground only**. Air freight is never available.\n- A **$75 hazmat handling fee** applies per shipment.\n- Add **3 business days** to normal processing time.\n- Only the carriers below can move hazmat.\n\n| Carrier | Hazmat accepted |\n|---|---|\n| XPO Logistics | Yes |\n| Old Dominion | Yes |\n| FedEx Freight | No |\n| UPS Supply Chain | No |\n| Estes Express | No |",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.8227
+      },
+      {
+        "rank": 3,
+        "id": "order-cancellation-policy_chunk_001",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 1. Customer cancellations\n\n| Order status | Can the customer cancel? | Fee |\n|---|---|---|\n| Processing, within 24 hours of order | Yes | None |\n| Processing, after 24 hours | Yes, if not yet picked | 10% of order value |\n| Shipped | No | Use the Returns Policy after delivery |\n| Delivered | No | Use the Returns Policy |",
+        "rrf_score": 0.027151,
+        "rerank_score": 0.013
+      },
+      {
+        "rank": 4,
+        "id": "special-orders-policy_chunk_002",
+        "document_name": "special-orders-policy.md",
+        "text": "# Special & Custom Orders Policy\n\n**Document ID:** POL-SPC-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Sales\n\n## 2. Terms\n- A **50% deposit** is required at order.\n- Lead time is quoted per order, typically 4 to 8 weeks.\n- Special orders are **non-cancellable** after deposit and **non-returnable**.",
+        "rrf_score": 0.028219,
+        "rerank_score": 0.0064
+      },
+      {
+        "rank": 5,
+        "id": "backorder-and-stock-policy_chunk_001",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 1. Out-of-stock items\nItems with zero stock can be ordered and ship in **10 to 15 business days** after the order date.",
+        "rrf_score": 0.028125,
+        "rerank_score": 0.0054
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly calculates the total processing time (2 business days for in-stock + 3 business days for hazmat = 5 business days) and identifies the $75 fee, both of which are directly supported by the provided chunks.",
+      "attempts": 1,
+      "prompt_tokens": 923,
+      "completion_tokens": 67,
+      "total_tokens": 990,
+      "cost_usd": 0.0,
+      "latency_sec": 7.78
     }
   },
   {
@@ -5025,6 +5979,59 @@
       "total_tokens": 917,
       "cost_usd": 0.0,
       "latency_sec": 7.56
+    },
+    "generated_answer_policies_metadata": "Yes. At 20 days past due, the account is on credit hold, and Meridian may cancel its open orders [credit-terms-policy.md#1].",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "credit-terms-policy_chunk_003",
+        "document_name": "credit-terms-policy.md",
+        "text": "# Credit Terms Policy\n\n**Document ID:** POL-CRD-01 | **Version:** 2.0 | **Effective date:** 2026-01-01 | **Owner:** Finance\n\n## 3. Late payment\nInvoices unpaid after the due date accrue a **1.5% monthly late fee**. Accounts more than 15 days past due are placed on credit hold, and open orders may be cancelled.",
+        "rrf_score": 0.032018,
+        "rerank_score": 0.5088
+      },
+      {
+        "rank": 2,
+        "id": "order-cancellation-policy_chunk_001",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 1. Customer cancellations\n\n| Order status | Can the customer cancel? | Fee |\n|---|---|---|\n| Processing, within 24 hours of order | Yes | None |\n| Processing, after 24 hours | Yes, if not yet picked | 10% of order value |\n| Shipped | No | Use the Returns Policy after delivery |\n| Delivered | No | Use the Returns Policy |",
+        "rrf_score": 0.032266,
+        "rerank_score": 0.0097
+      },
+      {
+        "rank": 3,
+        "id": "order-cancellation-policy_chunk_002",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 2. MS-initiated cancellations\nMS may cancel an order for credit hold (see POL-CRD-01), pricing errors, or discontinued stock. The customer is notified by email.",
+        "rrf_score": 0.031754,
+        "rerank_score": 0.0025
+      },
+      {
+        "rank": 4,
+        "id": "special-orders-policy_chunk_002",
+        "document_name": "special-orders-policy.md",
+        "text": "# Special & Custom Orders Policy\n\n**Document ID:** POL-SPC-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Sales\n\n## 2. Terms\n- A **50% deposit** is required at order.\n- Lead time is quoted per order, typically 4 to 8 weeks.\n- Special orders are **non-cancellable** after deposit and **non-returnable**.",
+        "rrf_score": 0.029631,
+        "rerank_score": 0.002
+      },
+      {
+        "rank": 5,
+        "id": "returns-policy-v2_chunk_003",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 3. Eligibility\n\n| Item type | Returnable? | Condition |\n|---|---|---|\n| Standard catalog items | Yes | Unused, original packaging |\n| PPE and Abrasives | Yes | Sealed and unopened only |\n| Hazardous goods (see POL-HAZ-01) | No | Not returnable under any circumstance |\n| Special / custom orders (see POL-SPC-01) | No | Not returnable |",
+        "rrf_score": 0.024846,
+        "rerank_score": 0.0008
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly identifies that accounts more than 15 days past due are placed on credit hold and open orders may be cancelled, which supports the conclusion for a 20-day past due account based on the provided chunk.",
+      "attempts": 1,
+      "prompt_tokens": 917,
+      "completion_tokens": 64,
+      "total_tokens": 981,
+      "cost_usd": 0.0,
+      "latency_sec": 7.74
     }
   },
   {
@@ -5293,6 +6300,59 @@
       "total_tokens": 970,
       "cost_usd": 0.0,
       "latency_sec": 7.7
+    },
+    "generated_answer_policies_metadata": "No. Warranty claims are not returns and carry no restocking fee. [warranty-policy.md#1]\n\n- Transit damage is excluded from warranty and handled under the Damaged & Incorrect Shipments Policy. [warranty-policy.md#3]\n- If carrier damage is confirmed, Meridian provides a replacement or full credit, pays return freight, and charges no restocking fee. [damaged-or-incorrect-shipments-policy.md#2]\n- Claims reported after 5 business days are reviewed case by case and are not guaranteed. [damaged-or-incorrect-shipments-policy.md#2]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "warranty-policy_chunk_002",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 2. Making a claim\n- Report the defect within **30 days of discovering it**, with the order number, SKU, quantity and photos.\n- Defective items are replaced or credited at MS's choice. Warranty claims are not \"returns\" and carry no restocking fee.\n- MS may request that failed items be sent back for inspection.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.7322
+      },
+      {
+        "rank": 2,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_002",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Resolution\n- Confirmed MS error or carrier damage: replacement or full credit, and MS pays return freight. No restocking fee.\n- Claims reported after 5 business days are reviewed case by case and are not guaranteed.",
+        "rrf_score": 0.032002,
+        "rerank_score": 0.3281
+      },
+      {
+        "rank": 3,
+        "id": "warranty-policy_chunk_003",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 3. Exclusions\nMisuse, unauthorized modification, normal wear, and damage in transit (handled under POL-DMG-01).",
+        "rrf_score": 0.027778,
+        "rerank_score": 0.1761
+      },
+      {
+        "rank": 4,
+        "id": "returns-policy-v2_chunk_002",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 2. Restocking fee\nAll approved returns are charged a **20% restocking fee**, calculated on the returned line value at the billed unit price. The fee is deducted from the credit issued.",
+        "rrf_score": 0.031514,
+        "rerank_score": 0.0243
+      },
+      {
+        "rank": 5,
+        "id": "warranty-policy_chunk_001",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 1. Coverage\nMS warrants that catalog products are free from manufacturing defects for the period shown below, counted from the delivery date.\n\n| Category | Warranty period | Notes |\n|---|---|---|\n| Valves & Fittings | 24 months | Excludes damage from incorrect media or pressure |\n| Electrical | 24 months | Must be installed by qualified personnel |\n| Hydraulics | 18 months | Seals and filter elements are consumables, 90 days |\n| Fasteners | 12 months | Manufacturing defects only |\n| Power & Hand Tools | 12 months | Excludes wear items such as blades and brushes |\n| Safety & PPE | 90 days | Defects only, not wear or misuse |\n| Abrasives | None | Consumable |\n| Facility & Janitorial | 90 days | Chemicals: shelf-life defects only |",
+        "rrf_score": 0.027619,
+        "rerank_score": 0.0025
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer accurately reflects the provided chunks: warranty claims have no restocking fee, transit damage is excluded from warranty and handled under the damaged shipments policy, and confirmed carrier damage results in replacement/credit with no restocking fee, with late claims reviewed case-by-case.",
+      "attempts": 1,
+      "prompt_tokens": 1066,
+      "completion_tokens": 72,
+      "total_tokens": 1138,
+      "cost_usd": 0.0,
+      "latency_sec": 9.69
     }
   },
   {
@@ -5561,6 +6621,59 @@
       "total_tokens": 996,
       "cost_usd": 0.0,
       "latency_sec": 7.57
+    },
+    "generated_answer_policies_metadata": "A shipped order cannot be canceled. The customer must wait until delivery and then follow the Returns Policy. [order-cancellation-policy.md#1]\n\n- To start a return, contact support with the order number, SKU, quantity, and reason. Support will issue an RMA number; returns without one are refused at the dock. [returns-policy-v2.md#4]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "order-cancellation-policy_chunk_001",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 1. Customer cancellations\n\n| Order status | Can the customer cancel? | Fee |\n|---|---|---|\n| Processing, within 24 hours of order | Yes | None |\n| Processing, after 24 hours | Yes, if not yet picked | 10% of order value |\n| Shipped | No | Use the Returns Policy after delivery |\n| Delivered | No | Use the Returns Policy |",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.2087
+      },
+      {
+        "rank": 2,
+        "id": "order-cancellation-policy_chunk_002",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 2. MS-initiated cancellations\nMS may cancel an order for credit hold (see POL-CRD-01), pricing errors, or discontinued stock. The customer is notified by email.",
+        "rrf_score": 0.031754,
+        "rerank_score": 0.0574
+      },
+      {
+        "rank": 3,
+        "id": "order-cancellation-policy_chunk_003",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 3. How to cancel\nEmail support with the order number. Cancellations are confirmed in writing.",
+        "rrf_score": 0.032002,
+        "rerank_score": 0.0064
+      },
+      {
+        "rank": 4,
+        "id": "returns-policy-v2_chunk_004",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 4. Process\n1. Contact support with the order number, SKU, quantity and reason.\n2. Support issues an RMA number. Returns without an RMA are refused at the dock.\n3. The customer pays return freight unless the return is due to an MS error.\n4. Credit is issued within 10 business days of the goods being received and inspected.",
+        "rrf_score": 0.028783,
+        "rerank_score": 0.0044
+      },
+      {
+        "rank": 5,
+        "id": "backorder-and-stock-policy_chunk_002",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 2. Partial quantities\nIf stock covers only part of an order line, MS ships the available quantity and backorders the rest, unless the customer asks for a single shipment.",
+        "rrf_score": 0.030798,
+        "rerank_score": 0.0043
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly states that shipped orders cannot be canceled and must use the Returns Policy, citing the correct document, and accurately details the return process steps from the provided Returns Policy chunk.",
+      "attempts": 1,
+      "prompt_tokens": 891,
+      "completion_tokens": 55,
+      "total_tokens": 946,
+      "cost_usd": 0.0,
+      "latency_sec": 7.88
     }
   },
   {
@@ -5825,6 +6938,59 @@
       "total_tokens": 901,
       "cost_usd": 0.0,
       "latency_sec": 7.51
+    },
+    "generated_answer_policies_metadata": "Catalog stock figures are updated daily. [backorder-and-stock-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "backorder-and-stock-policy_chunk_003",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 3. Stock figures\nStock levels in the catalog are updated daily and are not a reservation until the order is confirmed.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9848
+      },
+      {
+        "rank": 2,
+        "id": "bulk-pricing-policy_chunk_002",
+        "document_name": "bulk-pricing-policy.md",
+        "text": "# Bulk Pricing Policy\n\n**Document ID:** POL-BLK-01 | **Version:** 1.2 | **Effective date:** 2026-04-01 | **Owner:** Sales\n\n## 2. Rules\n- Discounts must be requested on the order or quote; they are not applied automatically.\n- Bulk discounts cannot be combined with early-payment discounts.\n- Quantities above current stock are subject to the Backorder Policy (POL-BKO-01).\n- Quotes are valid for 15 days.",
+        "rrf_score": 0.030777,
+        "rerank_score": 0.3647
+      },
+      {
+        "rank": 3,
+        "id": "backorder-and-stock-policy_chunk_001",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 1. Out-of-stock items\nItems with zero stock can be ordered and ship in **10 to 15 business days** after the order date.",
+        "rrf_score": 0.031746,
+        "rerank_score": 0.3377
+      },
+      {
+        "rank": 4,
+        "id": "backorder-and-stock-policy_chunk_002",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 2. Partial quantities\nIf stock covers only part of an order line, MS ships the available quantity and backorders the rest, unless the customer asks for a single shipment.",
+        "rrf_score": 0.031754,
+        "rerank_score": 0.16
+      },
+      {
+        "rank": 5,
+        "id": "bulk-pricing-policy_chunk_001",
+        "document_name": "bulk-pricing-policy.md",
+        "text": "# Bulk Pricing Policy\n\n**Document ID:** POL-BLK-01 | **Version:** 1.2 | **Effective date:** 2026-04-01 | **Owner:** Sales\n\n## 1. Quantity discounts\nDiscounts apply to the catalog unit price and are based on the quantity of a **single SKU on a single order**. Quantities of different SKUs are not combined.\n\n| Quantity of one SKU | Discount |\n|---|---|\n| 1 to 9 | 0% |\n| 10 to 24 | 3% |\n| 25 to 99 | 6% |\n| 100 to 249 | 10% |\n| 250 and over | Custom quote required |",
+        "rrf_score": 0.029437,
+        "rerank_score": 0.0264
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly states that stock figures are updated daily, which is directly supported by the provided chunk [backorder-and-stock-policy.md#1].",
+      "attempts": 1,
+      "prompt_tokens": 853,
+      "completion_tokens": 48,
+      "total_tokens": 901,
+      "cost_usd": 0.0,
+      "latency_sec": 6.9
     }
   },
   {
@@ -6089,6 +7255,59 @@
       "total_tokens": 886,
       "cost_usd": 0.0,
       "latency_sec": 7.56
+    },
+    "generated_answer_policies_metadata": "Under POL-SPC-01, custom orders typically take **4 to 8 weeks**, with lead time quoted per order. [special-orders-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "special-orders-policy_chunk_002",
+        "document_name": "special-orders-policy.md",
+        "text": "# Special & Custom Orders Policy\n\n**Document ID:** POL-SPC-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Sales\n\n## 2. Terms\n- A **50% deposit** is required at order.\n- Lead time is quoted per order, typically 4 to 8 weeks.\n- Special orders are **non-cancellable** after deposit and **non-returnable**.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.997
+      },
+      {
+        "rank": 2,
+        "id": "shipping-policy_chunk_001",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 1. Processing time\nIn-stock orders ship within **2 business days** of order placement. Hazardous goods add 3 business days (see POL-HAZ-01).",
+        "rrf_score": 0.031258,
+        "rerank_score": 0.1569
+      },
+      {
+        "rank": 3,
+        "id": "special-orders-policy_chunk_001",
+        "document_name": "special-orders-policy.md",
+        "text": "# Special & Custom Orders Policy\n\n**Document ID:** POL-SPC-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Sales\n\n## 1. Definition\nA special order is any item not in the standard catalog or modified to customer specification.",
+        "rrf_score": 0.032258,
+        "rerank_score": 0.1307
+      },
+      {
+        "rank": 4,
+        "id": "backorder-and-stock-policy_chunk_001",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 1. Out-of-stock items\nItems with zero stock can be ordered and ship in **10 to 15 business days** after the order date.",
+        "rrf_score": 0.025911,
+        "rerank_score": 0.0448
+      },
+      {
+        "rank": 5,
+        "id": "returns-policy-v2_chunk_003",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 3. Eligibility\n\n| Item type | Returnable? | Condition |\n|---|---|---|\n| Standard catalog items | Yes | Unused, original packaging |\n| PPE and Abrasives | Yes | Sealed and unopened only |\n| Hazardous goods (see POL-HAZ-01) | No | Not returnable under any circumstance |\n| Special / custom orders (see POL-SPC-01) | No | Not returnable |",
+        "rrf_score": 0.029387,
+        "rerank_score": 0.0437
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly identifies the lead time as 4 to 8 weeks and notes it is quoted per order, which is directly supported by the provided chunk from special-orders-policy.md#1.",
+      "attempts": 1,
+      "prompt_tokens": 830,
+      "completion_tokens": 57,
+      "total_tokens": 887,
+      "cost_usd": 0.0,
+      "latency_sec": 6.6
     }
   },
   {
@@ -6353,6 +7572,59 @@
       "total_tokens": 998,
       "cost_usd": 0.0,
       "latency_sec": 7.55
+    },
+    "generated_answer_policies_metadata": "POL-WAR-01 is owned by Quality & Compliance and is at version 2.1. [warranty-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "warranty-policy_chunk_003",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 3. Exclusions\nMisuse, unauthorized modification, normal wear, and damage in transit (handled under POL-DMG-01).",
+        "rrf_score": 0.032018,
+        "rerank_score": 0.9743
+      },
+      {
+        "rank": 2,
+        "id": "warranty-policy_chunk_002",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 2. Making a claim\n- Report the defect within **30 days of discovering it**, with the order number, SKU, quantity and photos.\n- Defective items are replaced or credited at MS's choice. Warranty claims are not \"returns\" and carry no restocking fee.\n- MS may request that failed items be sent back for inspection.",
+        "rrf_score": 0.03101,
+        "rerank_score": 0.9724
+      },
+      {
+        "rank": 3,
+        "id": "warranty-policy_chunk_001",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 1. Coverage\nMS warrants that catalog products are free from manufacturing defects for the period shown below, counted from the delivery date.\n\n| Category | Warranty period | Notes |\n|---|---|---|\n| Valves & Fittings | 24 months | Excludes damage from incorrect media or pressure |\n| Electrical | 24 months | Must be installed by qualified personnel |\n| Hydraulics | 18 months | Seals and filter elements are consumables, 90 days |\n| Fasteners | 12 months | Manufacturing defects only |\n| Power & Hand Tools | 12 months | Excludes wear items such as blades and brushes |\n| Safety & PPE | 90 days | Defects only, not wear or misuse |\n| Abrasives | None | Consumable |\n| Facility & Janitorial | 90 days | Chemicals: shelf-life defects only |",
+        "rrf_score": 0.0272,
+        "rerank_score": 0.9697
+      },
+      {
+        "rank": 4,
+        "id": "billing-disputes-policy_chunk_001",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 1. Dispute window\nDisputes must be raised within **30 days of the invoice date**.",
+        "rrf_score": 0.024869,
+        "rerank_score": 0.2481
+      },
+      {
+        "rank": 5,
+        "id": "backorder-and-stock-policy_chunk_002",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 2. Partial quantities\nIf stock covers only part of an order line, MS ships the available quantity and backorders the rest, unless the customer asks for a single shipment.",
+        "rrf_score": 0.02532,
+        "rerank_score": 0.2376
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly identifies the owner as 'Quality & Compliance' and the version as '2.1' based on the metadata in the provided chunks.",
+      "attempts": 1,
+      "prompt_tokens": 932,
+      "completion_tokens": 49,
+      "total_tokens": 981,
+      "cost_usd": 0.0,
+      "latency_sec": 11.3
     }
   },
   {
@@ -6617,6 +7889,59 @@
       "total_tokens": 874,
       "cost_usd": 0.0,
       "latency_sec": 7.53
+    },
+    "generated_answer_policies_metadata": "POL-SHP-01 charges $45 for liftgate service and $45 for inside delivery [shipping-policy.md#1].",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "shipping-policy_chunk_004",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 4. Delivery requirements\nLiftgate and inside delivery must be requested before shipment and cost $45 each. Residential delivery is not offered.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9942
+      },
+      {
+        "rank": 2,
+        "id": "shipping-policy_chunk_003",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 3. Freight charges (standard ground)\n\n| Order value (before tax) | Freight charge |\n|---|---|\n| Under $1,000 | $65 flat |\n| $1,000 to $4,999.99 | $120 flat |\n| $5,000 and over | Free |",
+        "rrf_score": 0.032258,
+        "rerank_score": 0.6351
+      },
+      {
+        "rank": 3,
+        "id": "shipping-policy_chunk_002",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Carriers and transit\nMS ships with FedEx Freight, UPS Supply Chain, XPO Logistics, Old Dominion and Estes Express. Standard ground transit within the contiguous US is **3 to 7 business days** from the ship date. Expedited (2 business days) is available for a 25% freight surcharge.",
+        "rrf_score": 0.02886,
+        "rerank_score": 0.4507
+      },
+      {
+        "rank": 4,
+        "id": "shipping-policy_chunk_005",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 5. Late shipments\nAn order is considered late only when it has not arrived after 7 business days from the ship date (ground). Freight charges are refunded only for late shipments or MS errors.",
+        "rrf_score": 0.028898,
+        "rerank_score": 0.1131
+      },
+      {
+        "rank": 5,
+        "id": "shipping-policy_chunk_001",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 1. Processing time\nIn-stock orders ship within **2 business days** of order placement. Hazardous goods add 3 business days (see POL-HAZ-01).",
+        "rrf_score": 0.030579,
+        "rerank_score": 0.0631
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The provided chunk [shipping-policy.md#1] explicitly states that liftgate and inside delivery cost $45 each, which supports the assistant's answer.",
+      "attempts": 1,
+      "prompt_tokens": 814,
+      "completion_tokens": 50,
+      "total_tokens": 864,
+      "cost_usd": 0.0,
+      "latency_sec": 4.53
     }
   },
   {
@@ -6881,6 +8206,59 @@
       "total_tokens": 866,
       "cost_usd": 0.0,
       "latency_sec": 6.52
+    },
+    "generated_answer_policies_metadata": "Email support with the order number to request cancellation. [order-cancellation-policy.md#3]\n- Cancellations are confirmed in writing. [order-cancellation-policy.md#3]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "order-cancellation-policy_chunk_002",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 2. MS-initiated cancellations\nMS may cancel an order for credit hold (see POL-CRD-01), pricing errors, or discontinued stock. The customer is notified by email.",
+        "rrf_score": 0.032266,
+        "rerank_score": 0.8978
+      },
+      {
+        "rank": 2,
+        "id": "order-cancellation-policy_chunk_001",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 1. Customer cancellations\n\n| Order status | Can the customer cancel? | Fee |\n|---|---|---|\n| Processing, within 24 hours of order | Yes | None |\n| Processing, after 24 hours | Yes, if not yet picked | 10% of order value |\n| Shipped | No | Use the Returns Policy after delivery |\n| Delivered | No | Use the Returns Policy |",
+        "rrf_score": 0.032266,
+        "rerank_score": 0.6454
+      },
+      {
+        "rank": 3,
+        "id": "order-cancellation-policy_chunk_003",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 3. How to cancel\nEmail support with the order number. Cancellations are confirmed in writing.",
+        "rrf_score": 0.032258,
+        "rerank_score": 0.6443
+      },
+      {
+        "rank": 4,
+        "id": "special-orders-policy_chunk_002",
+        "document_name": "special-orders-policy.md",
+        "text": "# Special & Custom Orders Policy\n\n**Document ID:** POL-SPC-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Sales\n\n## 2. Terms\n- A **50% deposit** is required at order.\n- Lead time is quoted per order, typically 4 to 8 weeks.\n- Special orders are **non-cancellable** after deposit and **non-returnable**.",
+        "rrf_score": 0.027027,
+        "rerank_score": 0.0644
+      },
+      {
+        "rank": 5,
+        "id": "support-and-escalation-policy_chunk_003",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 3. Identifying the customer\nAlways ask for the order number. If the customer cannot supply one, identify the order from the company name, products and approximate date.",
+        "rrf_score": 0.028485,
+        "rerank_score": 0.063
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer accurately reflects the requirements in section 3 of POL-CAN-01 (chunk #3), which states to email support with the order number and that cancellations are confirmed in writing.",
+      "attempts": 1,
+      "prompt_tokens": 834,
+      "completion_tokens": 59,
+      "total_tokens": 893,
+      "cost_usd": 0.0,
+      "latency_sec": 6.98
     }
   },
   {
@@ -7145,6 +8523,59 @@
       "total_tokens": 928,
       "cost_usd": 0.0,
       "latency_sec": 7.56
+    },
+    "generated_answer_policies_metadata": "The return window for eligible standard catalog items is **21 days from delivery**. [returns-policy-v2.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "returns-policy-v2_chunk_001",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 1. Return window\nCustomers may return eligible items within **21 days of delivery**. Requests received after day 21 are not accepted.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.7389
+      },
+      {
+        "rank": 2,
+        "id": "returns-policy-v2_chunk_003",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 3. Eligibility\n\n| Item type | Returnable? | Condition |\n|---|---|---|\n| Standard catalog items | Yes | Unused, original packaging |\n| PPE and Abrasives | Yes | Sealed and unopened only |\n| Hazardous goods (see POL-HAZ-01) | No | Not returnable under any circumstance |\n| Special / custom orders (see POL-SPC-01) | No | Not returnable |",
+        "rrf_score": 0.031281,
+        "rerank_score": 0.2115
+      },
+      {
+        "rank": 3,
+        "id": "special-orders-policy_chunk_001",
+        "document_name": "special-orders-policy.md",
+        "text": "# Special & Custom Orders Policy\n\n**Document ID:** POL-SPC-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Sales\n\n## 1. Definition\nA special order is any item not in the standard catalog or modified to customer specification.",
+        "rrf_score": 0.029206,
+        "rerank_score": 0.0033
+      },
+      {
+        "rank": 4,
+        "id": "warranty-policy_chunk_001",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 1. Coverage\nMS warrants that catalog products are free from manufacturing defects for the period shown below, counted from the delivery date.\n\n| Category | Warranty period | Notes |\n|---|---|---|\n| Valves & Fittings | 24 months | Excludes damage from incorrect media or pressure |\n| Electrical | 24 months | Must be installed by qualified personnel |\n| Hydraulics | 18 months | Seals and filter elements are consumables, 90 days |\n| Fasteners | 12 months | Manufacturing defects only |\n| Power & Hand Tools | 12 months | Excludes wear items such as blades and brushes |\n| Safety & PPE | 90 days | Defects only, not wear or misuse |\n| Abrasives | None | Consumable |\n| Facility & Janitorial | 90 days | Chemicals: shelf-life defects only |",
+        "rrf_score": 0.027973,
+        "rerank_score": 0.0026
+      },
+      {
+        "rank": 5,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_001",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 1. Reporting window\nReport damaged, missing or incorrect items within **5 business days of delivery**, with the order number, SKU, quantity and photos of the item and packaging.",
+        "rrf_score": 0.028612,
+        "rerank_score": 0.0022
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly identifies the 21-day return window from the provided chunk and accurately cites the source document.",
+      "attempts": 1,
+      "prompt_tokens": 960,
+      "completion_tokens": 41,
+      "total_tokens": 1001,
+      "cost_usd": 0.0,
+      "latency_sec": 7.62
     }
   },
   {
@@ -7409,6 +8840,59 @@
       "total_tokens": 937,
       "cost_usd": 0.0,
       "latency_sec": 7.58
+    },
+    "generated_answer_policies_metadata": "The restocking fee on approved returns is **20% of the returned line value at the billed unit price**, deducted from the credit issued [returns-policy-v2.md#1].",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "returns-policy-v2_chunk_002",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 2. Restocking fee\nAll approved returns are charged a **20% restocking fee**, calculated on the returned line value at the billed unit price. The fee is deducted from the credit issued.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9835
+      },
+      {
+        "rank": 2,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_002",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Resolution\n- Confirmed MS error or carrier damage: replacement or full credit, and MS pays return freight. No restocking fee.\n- Claims reported after 5 business days are reviewed case by case and are not guaranteed.",
+        "rrf_score": 0.026631,
+        "rerank_score": 0.0673
+      },
+      {
+        "rank": 3,
+        "id": "warranty-policy_chunk_002",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 2. Making a claim\n- Report the defect within **30 days of discovering it**, with the order number, SKU, quantity and photos.\n- Defective items are replaced or credited at MS's choice. Warranty claims are not \"returns\" and carry no restocking fee.\n- MS may request that failed items be sent back for inspection.",
+        "rrf_score": 0.029274,
+        "rerank_score": 0.0167
+      },
+      {
+        "rank": 4,
+        "id": "returns-policy-v2_chunk_004",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 4. Process\n1. Contact support with the order number, SKU, quantity and reason.\n2. Support issues an RMA number. Returns without an RMA are refused at the dock.\n3. The customer pays return freight unless the return is due to an MS error.\n4. Credit is issued within 10 business days of the goods being received and inspected.",
+        "rrf_score": 0.031754,
+        "rerank_score": 0.0031
+      },
+      {
+        "rank": 5,
+        "id": "returns-policy-v2_chunk_005",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 5. Applicability\nThis version applies to return requests received on or after its effective date.",
+        "rrf_score": 0.031281,
+        "rerank_score": 0.003
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer accurately reflects the 20% restocking fee and its calculation method as stated in the provided chunk returns-policy-v2.md#1.",
+      "attempts": 1,
+      "prompt_tokens": 849,
+      "completion_tokens": 49,
+      "total_tokens": 898,
+      "cost_usd": 0.0,
+      "latency_sec": 7.9
     }
   },
   {
@@ -7673,6 +9157,59 @@
       "total_tokens": 950,
       "cost_usd": 0.0,
       "latency_sec": 7.61
+    },
+    "generated_answer_policies_metadata": "Returns Policy Version 2.0 took effect on October 1, 2026, and applies to return requests received on or after that date. [returns-policy-v2.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "returns-policy-v2_chunk_005",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 5. Applicability\nThis version applies to return requests received on or after its effective date.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9736
+      },
+      {
+        "rank": 2,
+        "id": "returns-policy-v2_chunk_001",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 1. Return window\nCustomers may return eligible items within **21 days of delivery**. Requests received after day 21 are not accepted.",
+        "rrf_score": 0.032258,
+        "rerank_score": 0.8043
+      },
+      {
+        "rank": 3,
+        "id": "returns-policy-v2_chunk_004",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 4. Process\n1. Contact support with the order number, SKU, quantity and reason.\n2. Support issues an RMA number. Returns without an RMA are refused at the dock.\n3. The customer pays return freight unless the return is due to an MS error.\n4. Credit is issued within 10 business days of the goods being received and inspected.",
+        "rrf_score": 0.031498,
+        "rerank_score": 0.5073
+      },
+      {
+        "rank": 4,
+        "id": "returns-policy-v2_chunk_002",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 2. Restocking fee\nAll approved returns are charged a **20% restocking fee**, calculated on the returned line value at the billed unit price. The fee is deducted from the credit issued.",
+        "rrf_score": 0.02971,
+        "rerank_score": 0.4477
+      },
+      {
+        "rank": 5,
+        "id": "returns-policy-v2_chunk_003",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 3. Eligibility\n\n| Item type | Returnable? | Condition |\n|---|---|---|\n| Standard catalog items | Yes | Unused, original packaging |\n| PPE and Abrasives | Yes | Sealed and unopened only |\n| Hazardous goods (see POL-HAZ-01) | No | Not returnable under any circumstance |\n| Special / custom orders (see POL-SPC-01) | No | Not returnable |",
+        "rrf_score": 0.029274,
+        "rerank_score": 0.339
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly identifies the effective date (2026-10-01) and the applicability rule (return requests received on or after the effective date) directly from the provided chunk.",
+      "attempts": 1,
+      "prompt_tokens": 869,
+      "completion_tokens": 60,
+      "total_tokens": 929,
+      "cost_usd": 0.0,
+      "latency_sec": 7.78
     }
   },
   {
@@ -7884,6 +9421,59 @@
       "total_tokens": 889,
       "cost_usd": 0.0,
       "latency_sec": 6.57
+    },
+    "generated_answer_policies_metadata": "not in the documents",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "returns-policy-v2_chunk_002",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 2. Restocking fee\nAll approved returns are charged a **20% restocking fee**, calculated on the returned line value at the billed unit price. The fee is deducted from the credit issued.",
+        "rrf_score": 0.032522,
+        "rerank_score": 0.6217
+      },
+      {
+        "rank": 2,
+        "id": "returns-policy-v2_chunk_001",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 1. Return window\nCustomers may return eligible items within **21 days of delivery**. Requests received after day 21 are not accepted.",
+        "rrf_score": 0.032522,
+        "rerank_score": 0.1658
+      },
+      {
+        "rank": 3,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_002",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Resolution\n- Confirmed MS error or carrier damage: replacement or full credit, and MS pays return freight. No restocking fee.\n- Claims reported after 5 business days are reviewed case by case and are not guaranteed.",
+        "rrf_score": 0.028043,
+        "rerank_score": 0.0701
+      },
+      {
+        "rank": 4,
+        "id": "warranty-policy_chunk_002",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 2. Making a claim\n- Report the defect within **30 days of discovering it**, with the order number, SKU, quantity and photos.\n- Defective items are replaced or credited at MS's choice. Warranty claims are not \"returns\" and carry no restocking fee.\n- MS may request that failed items be sent back for inspection.",
+        "rrf_score": 0.029851,
+        "rerank_score": 0.0615
+      },
+      {
+        "rank": 5,
+        "id": "returns-policy-v2_chunk_004",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 4. Process\n1. Contact support with the order number, SKU, quantity and reason.\n2. Support issues an RMA number. Returns without an RMA are refused at the dock.\n3. The customer pays return freight unless the return is due to an MS error.\n4. Credit is issued within 10 business days of the goods being received and inspected.",
+        "rrf_score": 0.031746,
+        "rerank_score": 0.0315
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The provided chunks only contain information for Returns Policy Version 2.0, so the details for Version 1.3 are genuinely missing from the documents.",
+      "attempts": 1,
+      "prompt_tokens": 835,
+      "completion_tokens": 50,
+      "total_tokens": 885,
+      "cost_usd": 0.0,
+      "latency_sec": 6.87
     }
   },
   {
@@ -8157,6 +9747,59 @@
       "total_tokens": 990,
       "cost_usd": 0.0,
       "latency_sec": 8.57
+    },
+    "generated_answer_policies_metadata": "50 units of a single SKU on one order qualify for a 6% discount off the catalog unit price. [bulk-pricing-policy.md#1]\n- Request the discount on the order or quote; it is not applied automatically. [bulk-pricing-policy.md#3]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "bulk-pricing-policy_chunk_001",
+        "document_name": "bulk-pricing-policy.md",
+        "text": "# Bulk Pricing Policy\n\n**Document ID:** POL-BLK-01 | **Version:** 1.2 | **Effective date:** 2026-04-01 | **Owner:** Sales\n\n## 1. Quantity discounts\nDiscounts apply to the catalog unit price and are based on the quantity of a **single SKU on a single order**. Quantities of different SKUs are not combined.\n\n| Quantity of one SKU | Discount |\n|---|---|\n| 1 to 9 | 0% |\n| 10 to 24 | 3% |\n| 25 to 99 | 6% |\n| 100 to 249 | 10% |\n| 250 and over | Custom quote required |",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.7072
+      },
+      {
+        "rank": 2,
+        "id": "billing-disputes-policy_chunk_002",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 2. Pricing basis\nInvoices use the catalog unit price in effect on the order date, less any bulk discount agreed in writing. Verbal or undocumented quotes are not honored; a written quote reference is required.",
+        "rrf_score": 0.030777,
+        "rerank_score": 0.0156
+      },
+      {
+        "rank": 3,
+        "id": "bulk-pricing-policy_chunk_002",
+        "document_name": "bulk-pricing-policy.md",
+        "text": "# Bulk Pricing Policy\n\n**Document ID:** POL-BLK-01 | **Version:** 1.2 | **Effective date:** 2026-04-01 | **Owner:** Sales\n\n## 2. Rules\n- Discounts must be requested on the order or quote; they are not applied automatically.\n- Bulk discounts cannot be combined with early-payment discounts.\n- Quantities above current stock are subject to the Backorder Policy (POL-BKO-01).\n- Quotes are valid for 15 days.",
+        "rrf_score": 0.031281,
+        "rerank_score": 0.0105
+      },
+      {
+        "rank": 4,
+        "id": "credit-terms-policy_chunk_004",
+        "document_name": "credit-terms-policy.md",
+        "text": "# Credit Terms Policy\n\n**Document ID:** POL-CRD-01 | **Version:** 2.0 | **Effective date:** 2026-01-01 | **Owner:** Finance\n\n## 4. Early payment\nA 2% discount applies if paid within 10 days of invoice date (not combinable with bulk discounts).",
+        "rrf_score": 0.029287,
+        "rerank_score": 0.006
+      },
+      {
+        "rank": 5,
+        "id": "warranty-policy_chunk_002",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 2. Making a claim\n- Report the defect within **30 days of discovering it**, with the order number, SKU, quantity and photos.\n- Defective items are replaced or credited at MS's choice. Warranty claims are not \"returns\" and carry no restocking fee.\n- MS may request that failed items be sent back for inspection.",
+        "rrf_score": 0.03009,
+        "rerank_score": 0.0036
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly identifies the 6% discount for 50 units based on the table in chunk 1 and accurately cites the rule that discounts must be requested from chunk 3.",
+      "attempts": 1,
+      "prompt_tokens": 936,
+      "completion_tokens": 56,
+      "total_tokens": 992,
+      "cost_usd": 0.0,
+      "latency_sec": 7.58
     }
   },
   {
@@ -8377,7 +10020,7 @@
       "cost_usd": 0.0,
       "latency_sec": 7.51
     },
-    "rewritten_query": "Can a customer cancel an order that is still processing more than 24 hours after placing it, and does a cancellation fee apply?",
+    "rewritten_query": "Can a customer cancel an order that is still processing after 24 hours, and does a cancellation fee apply?",
     "generated_answer_policies_rewrite": "After 24 hours, a customer can cancel a processing order only if it hasn\u2019t been picked, and the cancellation fee is 10% of the order value. [order-cancellation-policy.md#1]",
     "generated_chunk_policies_rewrite": [
       {
@@ -8430,6 +10073,59 @@
       "total_tokens": 906,
       "cost_usd": 0.0,
       "latency_sec": 6.66
+    },
+    "generated_answer_policies_metadata": "After 24 hours, a customer can cancel a processing order only if it hasn\u2019t been picked, and the cancellation fee is 10% of the order value. [order-cancellation-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "order-cancellation-policy_chunk_001",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 1. Customer cancellations\n\n| Order status | Can the customer cancel? | Fee |\n|---|---|---|\n| Processing, within 24 hours of order | Yes | None |\n| Processing, after 24 hours | Yes, if not yet picked | 10% of order value |\n| Shipped | No | Use the Returns Policy after delivery |\n| Delivered | No | Use the Returns Policy |",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9918
+      },
+      {
+        "rank": 2,
+        "id": "order-cancellation-policy_chunk_002",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 2. MS-initiated cancellations\nMS may cancel an order for credit hold (see POL-CRD-01), pricing errors, or discontinued stock. The customer is notified by email.",
+        "rrf_score": 0.032258,
+        "rerank_score": 0.0271
+      },
+      {
+        "rank": 3,
+        "id": "credit-terms-policy_chunk_003",
+        "document_name": "credit-terms-policy.md",
+        "text": "# Credit Terms Policy\n\n**Document ID:** POL-CRD-01 | **Version:** 2.0 | **Effective date:** 2026-01-01 | **Owner:** Finance\n\n## 3. Late payment\nInvoices unpaid after the due date accrue a **1.5% monthly late fee**. Accounts more than 15 days past due are placed on credit hold, and open orders may be cancelled.",
+        "rrf_score": 0.026709,
+        "rerank_score": 0.0119
+      },
+      {
+        "rank": 4,
+        "id": "special-orders-policy_chunk_002",
+        "document_name": "special-orders-policy.md",
+        "text": "# Special & Custom Orders Policy\n\n**Document ID:** POL-SPC-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Sales\n\n## 2. Terms\n- A **50% deposit** is required at order.\n- Lead time is quoted per order, typically 4 to 8 weeks.\n- Special orders are **non-cancellable** after deposit and **non-returnable**.",
+        "rrf_score": 0.026667,
+        "rerank_score": 0.0057
+      },
+      {
+        "rank": 5,
+        "id": "order-cancellation-policy_chunk_003",
+        "document_name": "order-cancellation-policy.md",
+        "text": "# Order Cancellation Policy\n\n**Document ID:** POL-CAN-01 | **Version:** 1.1 | **Effective date:** 2026-02-15 | **Owner:** Customer Operations\n\n## 3. How to cancel\nEmail support with the order number. Cancellations are confirmed in writing.",
+        "rrf_score": 0.031746,
+        "rerank_score": 0.0039
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer accurately reflects the table in the provided chunk, stating that cancellation is possible if not yet picked and the fee is 10% of the order value.",
+      "attempts": 1,
+      "prompt_tokens": 850,
+      "completion_tokens": 52,
+      "total_tokens": 902,
+      "cost_usd": 0.0,
+      "latency_sec": 7.57
     }
   },
   {
@@ -8703,6 +10399,59 @@
       "total_tokens": 1108,
       "cost_usd": 0.0,
       "latency_sec": 9.65
+    },
+    "generated_answer_policies_metadata": "Abrasives have no warranty because they are consumables. [warranty-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "warranty-policy_chunk_001",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 1. Coverage\nMS warrants that catalog products are free from manufacturing defects for the period shown below, counted from the delivery date.\n\n| Category | Warranty period | Notes |\n|---|---|---|\n| Valves & Fittings | 24 months | Excludes damage from incorrect media or pressure |\n| Electrical | 24 months | Must be installed by qualified personnel |\n| Hydraulics | 18 months | Seals and filter elements are consumables, 90 days |\n| Fasteners | 12 months | Manufacturing defects only |\n| Power & Hand Tools | 12 months | Excludes wear items such as blades and brushes |\n| Safety & PPE | 90 days | Defects only, not wear or misuse |\n| Abrasives | None | Consumable |\n| Facility & Janitorial | 90 days | Chemicals: shelf-life defects only |",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.8604
+      },
+      {
+        "rank": 2,
+        "id": "returns-policy-v2_chunk_003",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 3. Eligibility\n\n| Item type | Returnable? | Condition |\n|---|---|---|\n| Standard catalog items | Yes | Unused, original packaging |\n| PPE and Abrasives | Yes | Sealed and unopened only |\n| Hazardous goods (see POL-HAZ-01) | No | Not returnable under any circumstance |\n| Special / custom orders (see POL-SPC-01) | No | Not returnable |",
+        "rrf_score": 0.029631,
+        "rerank_score": 0.014
+      },
+      {
+        "rank": 3,
+        "id": "warranty-policy_chunk_002",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 2. Making a claim\n- Report the defect within **30 days of discovering it**, with the order number, SKU, quantity and photos.\n- Defective items are replaced or credited at MS's choice. Warranty claims are not \"returns\" and carry no restocking fee.\n- MS may request that failed items be sent back for inspection.",
+        "rrf_score": 0.032002,
+        "rerank_score": 0.0016
+      },
+      {
+        "rank": 4,
+        "id": "warranty-policy_chunk_003",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 3. Exclusions\nMisuse, unauthorized modification, normal wear, and damage in transit (handled under POL-DMG-01).",
+        "rrf_score": 0.031754,
+        "rerank_score": 0.0013
+      },
+      {
+        "rank": 5,
+        "id": "returns-policy-v2_chunk_004",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 4. Process\n1. Contact support with the order number, SKU, quantity and reason.\n2. Support issues an RMA number. Returns without an RMA are refused at the dock.\n3. The customer pays return freight unless the return is due to an MS error.\n4. Credit is issued within 10 business days of the goods being received and inspected.",
+        "rrf_score": 0.027973,
+        "rerank_score": 0.0004
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly states that Abrasives have no warranty because they are consumables, which is directly supported by the table in warranty-policy.md#1.",
+      "attempts": 1,
+      "prompt_tokens": 1034,
+      "completion_tokens": 50,
+      "total_tokens": 1084,
+      "cost_usd": 0.0,
+      "latency_sec": 8.59
     }
   },
   {
@@ -8923,7 +10672,7 @@
       "cost_usd": 0.0,
       "latency_sec": 7.36
     },
-    "rewritten_query": "What is the escalation policy when a customer threatens to leave because of repeated delivery failures?",
+    "rewritten_query": "What is the escalation policy when a customer threatens to leave because of repeated delivery failures? Should the issue still go to the Logistics Manager?",
     "generated_answer_policies_rewrite": "If a customer threatens to leave, escalate to the Account Manager [support-and-escalation-policy.md#1].",
     "generated_chunk_policies_rewrite": [
       {
@@ -8976,6 +10725,59 @@
       "total_tokens": 842,
       "cost_usd": 0.0,
       "latency_sec": 6.53
+    },
+    "generated_answer_policies_metadata": "Escalate to the Account Manager if the customer threatens to leave [support-and-escalation-policy.md#1].",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "support-and-escalation-policy_chunk_002",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 2. Escalation\n\n| Situation | Escalate to |\n|---|---|\n| Disputed amount over $5,000 | Finance Manager |\n| Damage or safety complaint | Quality Manager |\n| Repeated delivery failures | Logistics Manager |\n| Customer threatens to leave | Account Manager |",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9145
+      },
+      {
+        "rank": 2,
+        "id": "support-and-escalation-policy_chunk_003",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 3. Identifying the customer\nAlways ask for the order number. If the customer cannot supply one, identify the order from the company name, products and approximate date.",
+        "rrf_score": 0.032002,
+        "rerank_score": 0.0211
+      },
+      {
+        "rank": 3,
+        "id": "support-and-escalation-policy_chunk_001",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 1. Hours and response times\nSupport is open Monday to Friday, 7:00 to 18:00 Central Time. Emails receive a first response within **1 business day**.",
+        "rrf_score": 0.029644,
+        "rerank_score": 0.008
+      },
+      {
+        "rank": 4,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_001",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 1. Reporting window\nReport damaged, missing or incorrect items within **5 business days of delivery**, with the order number, SKU, quantity and photos of the item and packaging.",
+        "rrf_score": 0.031258,
+        "rerank_score": 0.0013
+      },
+      {
+        "rank": 5,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_002",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Resolution\n- Confirmed MS error or carrier damage: replacement or full credit, and MS pays return freight. No restocking fee.\n- Claims reported after 5 business days are reviewed case by case and are not guaranteed.",
+        "rrf_score": 0.026333,
+        "rerank_score": 0.0011
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The answer correctly identifies that a customer threatening to leave should be escalated to the Account Manager, which is directly supported by the table in the provided chunk [support-and-escalation-policy.md#1].",
+      "attempts": 1,
+      "prompt_tokens": 840,
+      "completion_tokens": 59,
+      "total_tokens": 899,
+      "cost_usd": 0.0,
+      "latency_sec": 7.62
     }
   },
   {
@@ -9196,7 +10998,7 @@
       "cost_usd": 0.0,
       "latency_sec": 7.33
     },
-    "rewritten_query": "Does the shipping provider that offers liftgate service also offer residential delivery?",
+    "rewritten_query": "Does the shipping provider that offers liftgate delivery also offer residential delivery?",
     "generated_answer_policies_rewrite": "No, Meridian Supply Co. does not offer residential delivery. [shipping-policy.md#1]",
     "generated_chunk_policies_rewrite": [
       {
@@ -9249,6 +11051,59 @@
       "total_tokens": 885,
       "cost_usd": 0.0,
       "latency_sec": 7.5
+    },
+    "generated_answer_policies_metadata": "No, Meridian Supply Co. does not offer residential delivery. [shipping-policy.md#1]",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "shipping-policy_chunk_004",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 4. Delivery requirements\nLiftgate and inside delivery must be requested before shipment and cost $45 each. Residential delivery is not offered.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.9788
+      },
+      {
+        "rank": 2,
+        "id": "hazardous-goods-policy_chunk_002",
+        "document_name": "hazardous-goods-policy.md",
+        "text": "# Hazardous Goods Policy\n\n**Document ID:** POL-HAZ-01 | **Version:** 1.4 | **Effective date:** 2026-01-15 | **Owner:** Compliance\n\n## 2. Shipping rules\n- Hazmat ships **ground only**. Air freight is never available.\n- A **$75 hazmat handling fee** applies per shipment.\n- Add **3 business days** to normal processing time.\n- Only the carriers below can move hazmat.\n\n| Carrier | Hazmat accepted |\n|---|---|\n| XPO Logistics | Yes |\n| Old Dominion | Yes |\n| FedEx Freight | No |\n| UPS Supply Chain | No |\n| Estes Express | No |",
+        "rrf_score": 0.028814,
+        "rerank_score": 0.0011
+      },
+      {
+        "rank": 3,
+        "id": "shipping-policy_chunk_002",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Carriers and transit\nMS ships with FedEx Freight, UPS Supply Chain, XPO Logistics, Old Dominion and Estes Express. Standard ground transit within the contiguous US is **3 to 7 business days** from the ship date. Expedited (2 business days) is available for a 25% freight surcharge.",
+        "rrf_score": 0.030622,
+        "rerank_score": 0.0007
+      },
+      {
+        "rank": 4,
+        "id": "damaged-or-incorrect-shipments-policy_chunk_003",
+        "document_name": "damaged-or-incorrect-shipments-policy.md",
+        "text": "# Damaged & Incorrect Shipments Policy\n\n**Document ID:** POL-DMG-01 | **Version:** 1.2 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 3. Receiving tip\nNote visible damage on the carrier's delivery receipt at the dock; it speeds up the carrier claim.",
+        "rrf_score": 0.031514,
+        "rerank_score": 0.0002
+      },
+      {
+        "rank": 5,
+        "id": "shipping-policy_chunk_005",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 5. Late shipments\nAn order is considered late only when it has not arrived after 7 business days from the ship date (ground). Freight charges are refunded only for late shipments or MS errors.",
+        "rrf_score": 0.029911,
+        "rerank_score": 0.0001
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The provided chunk [shipping-policy.md#1] explicitly states that 'Residential delivery is not offered,' which directly supports the assistant's answer.",
+      "attempts": 1,
+      "prompt_tokens": 839,
+      "completion_tokens": 48,
+      "total_tokens": 887,
+      "cost_usd": 0.0,
+      "latency_sec": 6.61
     }
   },
   {
@@ -9508,6 +11363,59 @@
       "total_tokens": 1158,
       "cost_usd": 0.0,
       "latency_sec": 8.63
+    },
+    "generated_answer_policies_metadata": "not in the documents",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "bulk-pricing-policy_chunk_001",
+        "document_name": "bulk-pricing-policy.md",
+        "text": "# Bulk Pricing Policy\n\n**Document ID:** POL-BLK-01 | **Version:** 1.2 | **Effective date:** 2026-04-01 | **Owner:** Sales\n\n## 1. Quantity discounts\nDiscounts apply to the catalog unit price and are based on the quantity of a **single SKU on a single order**. Quantities of different SKUs are not combined.\n\n| Quantity of one SKU | Discount |\n|---|---|\n| 1 to 9 | 0% |\n| 10 to 24 | 3% |\n| 25 to 99 | 6% |\n| 100 to 249 | 10% |\n| 250 and over | Custom quote required |",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.0084
+      },
+      {
+        "rank": 2,
+        "id": "warranty-policy_chunk_001",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 1. Coverage\nMS warrants that catalog products are free from manufacturing defects for the period shown below, counted from the delivery date.\n\n| Category | Warranty period | Notes |\n|---|---|---|\n| Valves & Fittings | 24 months | Excludes damage from incorrect media or pressure |\n| Electrical | 24 months | Must be installed by qualified personnel |\n| Hydraulics | 18 months | Seals and filter elements are consumables, 90 days |\n| Fasteners | 12 months | Manufacturing defects only |\n| Power & Hand Tools | 12 months | Excludes wear items such as blades and brushes |\n| Safety & PPE | 90 days | Defects only, not wear or misuse |\n| Abrasives | None | Consumable |\n| Facility & Janitorial | 90 days | Chemicals: shelf-life defects only |",
+        "rrf_score": 0.029324,
+        "rerank_score": 0.0035
+      },
+      {
+        "rank": 3,
+        "id": "warranty-policy_chunk_002",
+        "document_name": "warranty-policy.md",
+        "text": "# Product Warranty Policy\n\n**Document ID:** POL-WAR-01 | **Version:** 2.1 | **Effective date:** 2026-01-15 | **Owner:** Quality & Compliance\n\n## 2. Making a claim\n- Report the defect within **30 days of discovering it**, with the order number, SKU, quantity and photos.\n- Defective items are replaced or credited at MS's choice. Warranty claims are not \"returns\" and carry no restocking fee.\n- MS may request that failed items be sent back for inspection.",
+        "rrf_score": 0.031514,
+        "rerank_score": 0.0027
+      },
+      {
+        "rank": 4,
+        "id": "returns-policy-v2_chunk_004",
+        "document_name": "returns-policy-v2.md",
+        "text": "# Returns & Restocking Policy\n\n**Document ID:** POL-RET-01 | **Version:** 2.0 | **Effective date:** 2026-10-01 | **Owner:** Customer Operations\n\n## 4. Process\n1. Contact support with the order number, SKU, quantity and reason.\n2. Support issues an RMA number. Returns without an RMA are refused at the dock.\n3. The customer pays return freight unless the return is due to an MS error.\n4. Credit is issued within 10 business days of the goods being received and inspected.",
+        "rrf_score": 0.03009,
+        "rerank_score": 0.0014
+      },
+      {
+        "rank": 5,
+        "id": "backorder-and-stock-policy_chunk_002",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 2. Partial quantities\nIf stock covers only part of an order line, MS ships the available quantity and backorders the rest, unless the customer asks for a single shipment.",
+        "rrf_score": 0.029437,
+        "rerank_score": 0.0007
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The provided chunks contain only policy documents (pricing, warranty, returns, stock) and do not include a product catalog or specific data for SKU MS-VLV-0200, so the information is genuinely missing.",
+      "attempts": 1,
+      "prompt_tokens": 1057,
+      "completion_tokens": 63,
+      "total_tokens": 1120,
+      "cost_usd": 0.0,
+      "latency_sec": 9.61
     }
   },
   {
@@ -9767,6 +11675,59 @@
       "total_tokens": 911,
       "cost_usd": 0.0,
       "latency_sec": 7.53
+    },
+    "generated_answer_policies_metadata": "not in the documents",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "shipping-policy_chunk_002",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Carriers and transit\nMS ships with FedEx Freight, UPS Supply Chain, XPO Logistics, Old Dominion and Estes Express. Standard ground transit within the contiguous US is **3 to 7 business days** from the ship date. Expedited (2 business days) is available for a 25% freight surcharge.",
+        "rrf_score": 0.032266,
+        "rerank_score": 0.0011
+      },
+      {
+        "rank": 2,
+        "id": "hazardous-goods-policy_chunk_002",
+        "document_name": "hazardous-goods-policy.md",
+        "text": "# Hazardous Goods Policy\n\n**Document ID:** POL-HAZ-01 | **Version:** 1.4 | **Effective date:** 2026-01-15 | **Owner:** Compliance\n\n## 2. Shipping rules\n- Hazmat ships **ground only**. Air freight is never available.\n- A **$75 hazmat handling fee** applies per shipment.\n- Add **3 business days** to normal processing time.\n- Only the carriers below can move hazmat.\n\n| Carrier | Hazmat accepted |\n|---|---|\n| XPO Logistics | Yes |\n| Old Dominion | Yes |\n| FedEx Freight | No |\n| UPS Supply Chain | No |\n| Estes Express | No |",
+        "rrf_score": 0.031025,
+        "rerank_score": 0.001
+      },
+      {
+        "rank": 3,
+        "id": "shipping-policy_chunk_004",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 4. Delivery requirements\nLiftgate and inside delivery must be requested before shipment and cost $45 each. Residential delivery is not offered.",
+        "rrf_score": 0.03101,
+        "rerank_score": 0.0005
+      },
+      {
+        "rank": 4,
+        "id": "shipping-policy_chunk_003",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 3. Freight charges (standard ground)\n\n| Order value (before tax) | Freight charge |\n|---|---|\n| Under $1,000 | $65 flat |\n| $1,000 to $4,999.99 | $120 flat |\n| $5,000 and over | Free |",
+        "rrf_score": 0.032258,
+        "rerank_score": 0.0004
+      },
+      {
+        "rank": 5,
+        "id": "shipping-policy_chunk_005",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 5. Late shipments\nAn order is considered late only when it has not arrived after 7 business days from the ship date (ground). Freight charges are refunded only for late shipments or MS errors.",
+        "rrf_score": 0.031545,
+        "rerank_score": 0.0004
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The provided chunks only mention shipping within the contiguous US and do not contain any information regarding international shipping to Canada or Mexico, so the answer is correct.",
+      "attempts": 1,
+      "prompt_tokens": 862,
+      "completion_tokens": 49,
+      "total_tokens": 911,
+      "cost_usd": 0.0,
+      "latency_sec": 7.59
     }
   },
   {
@@ -10026,6 +11987,59 @@
       "total_tokens": 864,
       "cost_usd": 0.0,
       "latency_sec": 7.53
+    },
+    "generated_answer_policies_metadata": "not in the documents",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "credit-terms-policy_chunk_004",
+        "document_name": "credit-terms-policy.md",
+        "text": "# Credit Terms Policy\n\n**Document ID:** POL-CRD-01 | **Version:** 2.0 | **Effective date:** 2026-01-01 | **Owner:** Finance\n\n## 4. Early payment\nA 2% discount applies if paid within 10 days of invoice date (not combinable with bulk discounts).",
+        "rrf_score": 0.029631,
+        "rerank_score": 0.0002
+      },
+      {
+        "rank": 2,
+        "id": "hazardous-goods-policy_chunk_002",
+        "document_name": "hazardous-goods-policy.md",
+        "text": "# Hazardous Goods Policy\n\n**Document ID:** POL-HAZ-01 | **Version:** 1.4 | **Effective date:** 2026-01-15 | **Owner:** Compliance\n\n## 2. Shipping rules\n- Hazmat ships **ground only**. Air freight is never available.\n- A **$75 hazmat handling fee** applies per shipment.\n- Add **3 business days** to normal processing time.\n- Only the carriers below can move hazmat.\n\n| Carrier | Hazmat accepted |\n|---|---|\n| XPO Logistics | Yes |\n| Old Dominion | Yes |\n| FedEx Freight | No |\n| UPS Supply Chain | No |\n| Estes Express | No |",
+        "rrf_score": 0.026263,
+        "rerank_score": 0.0002
+      },
+      {
+        "rank": 3,
+        "id": "billing-disputes-policy_chunk_003",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 3. Resolution\n\n| Finding | Action |\n|---|---|\n| Customer overcharged | Credit memo for the difference |\n| Customer undercharged | Difference may be re-invoiced within 60 days |\n| No error found | Dispute closed with explanation |",
+        "rrf_score": 0.032266,
+        "rerank_score": 0.0001
+      },
+      {
+        "rank": 4,
+        "id": "billing-disputes-policy_chunk_002",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 2. Pricing basis\nInvoices use the catalog unit price in effect on the order date, less any bulk discount agreed in writing. Verbal or undocumented quotes are not honored; a written quote reference is required.",
+        "rrf_score": 0.031754,
+        "rerank_score": 0.0001
+      },
+      {
+        "rank": 5,
+        "id": "billing-disputes-policy_chunk_004",
+        "document_name": "billing-disputes-policy.md",
+        "text": "# Invoice & Billing Disputes Policy\n\n**Document ID:** POL-BIL-01 | **Version:** 1.5 | **Effective date:** 2026-01-15 | **Owner:** Finance\n\n## 4. Payment during dispute\nUndisputed amounts remain due by the original due date.",
+        "rrf_score": 0.03031,
+        "rerank_score": 0.0001
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The provided chunks discuss credit terms, hazardous goods shipping, and billing disputes, but contain no information regarding accepted payment methods such as American Express or cryptocurrency.",
+      "attempts": 1,
+      "prompt_tokens": 815,
+      "completion_tokens": 49,
+      "total_tokens": 864,
+      "cost_usd": 0.0,
+      "latency_sec": 6.56
     }
   },
   {
@@ -10285,6 +12299,59 @@
       "total_tokens": 926,
       "cost_usd": 0.0,
       "latency_sec": 7.73
+    },
+    "generated_answer_policies_metadata": "not in the documents",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "shipping-policy_chunk_005",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 5. Late shipments\nAn order is considered late only when it has not arrived after 7 business days from the ship date (ground). Freight charges are refunded only for late shipments or MS errors.",
+        "rrf_score": 0.03101,
+        "rerank_score": 0.0006
+      },
+      {
+        "rank": 2,
+        "id": "shipping-policy_chunk_003",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 3. Freight charges (standard ground)\n\n| Order value (before tax) | Freight charge |\n|---|---|\n| Under $1,000 | $65 flat |\n| $1,000 to $4,999.99 | $120 flat |\n| $5,000 and over | Free |",
+        "rrf_score": 0.031054,
+        "rerank_score": 0.0005
+      },
+      {
+        "rank": 3,
+        "id": "shipping-policy_chunk_002",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 2. Carriers and transit\nMS ships with FedEx Freight, UPS Supply Chain, XPO Logistics, Old Dominion and Estes Express. Standard ground transit within the contiguous US is **3 to 7 business days** from the ship date. Expedited (2 business days) is available for a 25% freight surcharge.",
+        "rrf_score": 0.032787,
+        "rerank_score": 0.0004
+      },
+      {
+        "rank": 4,
+        "id": "hazardous-goods-policy_chunk_002",
+        "document_name": "hazardous-goods-policy.md",
+        "text": "# Hazardous Goods Policy\n\n**Document ID:** POL-HAZ-01 | **Version:** 1.4 | **Effective date:** 2026-01-15 | **Owner:** Compliance\n\n## 2. Shipping rules\n- Hazmat ships **ground only**. Air freight is never available.\n- A **$75 hazmat handling fee** applies per shipment.\n- Add **3 business days** to normal processing time.\n- Only the carriers below can move hazmat.\n\n| Carrier | Hazmat accepted |\n|---|---|\n| XPO Logistics | Yes |\n| Old Dominion | Yes |\n| FedEx Freight | No |\n| UPS Supply Chain | No |\n| Estes Express | No |",
+        "rrf_score": 0.030159,
+        "rerank_score": 0.0004
+      },
+      {
+        "rank": 5,
+        "id": "shipping-policy_chunk_004",
+        "document_name": "shipping-policy.md",
+        "text": "# Shipping & Freight Policy\n\n**Document ID:** POL-SHP-01 | **Version:** 3.0 | **Effective date:** 2026-02-01 | **Owner:** Logistics\n\n## 4. Delivery requirements\nLiftgate and inside delivery must be requested before shipment and cost $45 each. Residential delivery is not offered.",
+        "rrf_score": 0.030777,
+        "rerank_score": 0.0003
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The provided chunks do not contain definitions or explanations for LTL (Less Than Truckload) or FTL (Full Truckload) freight, so the answer correctly states the information is not in the documents.",
+      "attempts": 1,
+      "prompt_tokens": 866,
+      "completion_tokens": 60,
+      "total_tokens": 926,
+      "cost_usd": 0.0,
+      "latency_sec": 7.57
     }
   },
   {
@@ -10544,6 +12611,59 @@
       "total_tokens": 818,
       "cost_usd": 0.0,
       "latency_sec": 5.55
+    },
+    "generated_answer_policies_metadata": "not in the documents",
+    "generated_chunk_policies_metadata": [
+      {
+        "rank": 1,
+        "id": "support-and-escalation-policy_chunk_003",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 3. Identifying the customer\nAlways ask for the order number. If the customer cannot supply one, identify the order from the company name, products and approximate date.",
+        "rrf_score": 0.030077,
+        "rerank_score": 0.0003
+      },
+      {
+        "rank": 2,
+        "id": "backorder-and-stock-policy_chunk_002",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 2. Partial quantities\nIf stock covers only part of an order line, MS ships the available quantity and backorders the rest, unless the customer asks for a single shipment.",
+        "rrf_score": 0.030331,
+        "rerank_score": 0.0002
+      },
+      {
+        "rank": 3,
+        "id": "support-and-escalation-policy_chunk_001",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 1. Hours and response times\nSupport is open Monday to Friday, 7:00 to 18:00 Central Time. Emails receive a first response within **1 business day**.",
+        "rrf_score": 0.029643,
+        "rerank_score": 0.0002
+      },
+      {
+        "rank": 4,
+        "id": "support-and-escalation-policy_chunk_002",
+        "document_name": "support-and-escalation-policy.md",
+        "text": "# Customer Support & Escalation Policy\n\n**Document ID:** POL-SUP-01 | **Version:** 1.1 | **Effective date:** 2026-02-01 | **Owner:** Customer Operations\n\n## 2. Escalation\n\n| Situation | Escalate to |\n|---|---|\n| Disputed amount over $5,000 | Finance Manager |\n| Damage or safety complaint | Quality Manager |\n| Repeated delivery failures | Logistics Manager |\n| Customer threatens to leave | Account Manager |",
+        "rrf_score": 0.026294,
+        "rerank_score": 0.0002
+      },
+      {
+        "rank": 5,
+        "id": "backorder-and-stock-policy_chunk_003",
+        "document_name": "backorder-and-stock-policy.md",
+        "text": "# Backorder & Stock Policy\n\n**Document ID:** POL-BKO-01 | **Version:** 1.0 | **Effective date:** 2026-01-15 | **Owner:** Supply Chain\n\n## 3. Stock figures\nStock levels in the catalog are updated daily and are not a reservation until the order is confirmed.",
+        "rrf_score": 0.031778,
+        "rerank_score": 0.0001
+      }
+    ],
+    "faithfulness_policies_metadata": {
+      "faithful": 1,
+      "reason": "The provided chunks contain policies for customer support and backorders, but do not contain any information regarding employee PTO or remote work policies.",
+      "attempts": 1,
+      "prompt_tokens": 772,
+      "completion_tokens": 46,
+      "total_tokens": 818,
+      "cost_usd": 0.0,
+      "latency_sec": 6.74
     }
   }
 ]

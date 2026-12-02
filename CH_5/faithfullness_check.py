@@ -122,7 +122,7 @@ def main():
     golden_path = Path(GOLDEN_SET_PATH)
     dataset = json.loads(golden_path.read_text(encoding="utf-8"))
 
-    collections = ["policies_rewrite"]
+    collections = ["policies_metadata"]
     scores = {col: [] for col in collections}
 
     for item in dataset:

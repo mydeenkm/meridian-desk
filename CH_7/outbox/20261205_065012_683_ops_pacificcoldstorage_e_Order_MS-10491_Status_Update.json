@@ -1,0 +1,8 @@
+{
+  "status": "draft_saved",
+  "sent": false,
+  "to": "ops@pacificcoldstorage.example",
+  "subject": "Order MS-10491 Status Update",
+  "body": "Hello Pacific Cold Storage team,\n\nHere is the current status of your order MS-10491.\n\nOrder details:\n- Order date: 2026-11-15\n- Status: Processing\n- Carrier: Estes Express\n- Line item: Concrete Anchor, 316 Stainless Steel (1/2-inch), SKU MS-FST-0163, qty 42 at $42.06 each\n- Order total: $1,766.52\n\nCancellation rules (POL-CAN-01):\n- Processing, within 24 hours of the order: you can cancel at no fee.\n- Processing, after 24 hours: you can cancel if the order has not yet been picked. A fee of 10% of the order value applies. For this order, that is about $176.65.\n- Shipped: the order can't be cancelled. Once it is delivered, the Returns Policy applies.\n- Delivered: the order can't be cancelled. The Returns Policy applies.\n- To cancel, email support with the order number. Cancellations are confirmed in writing.\n\nPlease let us know if you have any questions.\n\nBest regards,\nMeridian Supply Co. Customer Operations",
+  "saved_at": "2026-12-05T06:50:12"
+}

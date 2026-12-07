@@ -4,6 +4,66 @@
 - (none recorded yet)
 
 ## Key IDs & Entities
+- [2026-12-07 07:23 UTC] IDs seen: MS-10003
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] IDs seen: MS-10003
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] IDs seen: MS-10003
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] IDs seen: MS-10003
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] No new IDs detected
+- [2026-12-07 07:23 UTC] IDs seen: MS-10003
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] IDs seen: MS-10003
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] IDs seen: MS-10003
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] IDs seen: MS-10003
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] IDs seen: MS-10003
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:22 UTC] IDs seen: MS-10003
+- [2026-12-07 07:22 UTC] No new IDs detected
+- [2026-12-07 07:21 UTC] No new IDs detected
+- [2026-12-07 07:21 UTC] No new IDs detected
+- [2026-12-07 07:21 UTC] No new IDs detected
+- [2026-12-07 07:21 UTC] IDs seen: MS-10003
+- [2026-12-07 07:21 UTC] No new IDs detected
+- [2026-12-07 07:21 UTC] No new IDs detected
+- [2026-12-07 07:21 UTC] No new IDs detected
+- [2026-12-07 07:21 UTC] No new IDs detected
+- [2026-12-07 07:21 UTC] IDs seen: MS-10003
+- [2026-12-07 07:21 UTC] No new IDs detected
+- [2026-12-07 07:21 UTC] No new IDs detected
+- [2026-12-07 07:21 UTC] No new IDs detected
+- [2026-12-07 07:21 UTC] IDs seen: MS-10003
 - [2026-12-07 07:08 UTC] No new IDs detected
 - [2026-12-07 07:06 UTC] No new IDs detected
 - [2026-12-07 07:03 UTC] No new IDs detected
@@ -30,6 +90,66 @@
 - (none yet)
 
 ## Progress & Findings
+- [2026-12-07 07:23 UTC] Q: Step 60: Check status reminder for order MS-10003 and SKU MS-ABR-0119. -> A: Order MS-10003 for Summit Aerospace Parts was delivered and included 18 units of SKU MS-ABR-0119. - MS-ABR-0119 — Tungsten Carbide Deburring Burr (80-Grit): 779 units last reported in stock. No live stock check was run. 
+- [2026-12-07 07:23 UTC] Q: Step 59: Quick operational check #59 for desk readiness. -> A: Step 59: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 58: Quick operational check #58 for desk readiness. -> A: Step 58: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 57: Quick operational check #57 for desk readiness. -> A: Step 57: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 56: Quick operational check #56 for desk readiness. -> A: Step 56: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 55: Check status reminder for order MS-10003 and SKU MS-ABR-0119. -> A: Order MS-10003 for Summit Aerospace Parts was delivered and included 18 units of SKU MS-ABR-0119. - MS-ABR-0119 — Tungsten Carbide Deburring Burr (80-Grit): 779 units last reported in stock. No live stock check was run. 
+- [2026-12-07 07:23 UTC] Q: Step 54: Quick operational check #54 for desk readiness. -> A: Step 54: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 53: Quick operational check #53 for desk readiness. -> A: Step 53: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 52: Quick operational check #52 for desk readiness. -> A: Step 52: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 51: Quick operational check #51 for desk readiness. -> A: Step 51: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 50: Check status reminder for order MS-10003 and SKU MS-ABR-0119. -> A: Order MS-10003 for Summit Aerospace Parts was delivered and included 18 units of SKU MS-ABR-0119. - MS-ABR-0119 — Tungsten Carbide Deburring Burr (80-Grit): 779 units last reported in stock. No live stock check was run. 
+- [2026-12-07 07:23 UTC] Q: Step 49: Quick operational check #49 for desk readiness. -> A: Step 49: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 48: Quick operational check #48 for desk readiness. -> A: Step 48: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 47: Quick operational check #47 for desk readiness. -> A: Step 47: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 46: Quick operational check #46 for desk readiness. -> A: Step 46: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 45: Check status reminder for order MS-10003 and SKU MS-ABR-0119. -> A: Order MS-10003 for Summit Aerospace Parts was delivered and included 18 units of SKU MS-ABR-0119. - MS-ABR-0119 — Tungsten Carbide Deburring Burr (80-Grit): 779 units last reported in stock. No live stock check was run. 
+- [2026-12-07 07:23 UTC] Q: Step 44: Quick operational check #44 for desk readiness. -> A: Step 44: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 43: Quick operational check #43 for desk readiness. -> A: Step 43: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 42: Quick operational check #42 for desk readiness. -> A: Step 42: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 41: Quick operational check #41 for desk readiness. -> A: Step 41: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:23 UTC] Q: Step 40: Check status reminder for order MS-10003 and SKU MS-ABR-0119. -> A: Order MS-10003 for Summit Aerospace Parts was delivered and included 18 units of SKU MS-ABR-0119. - MS-ABR-0119 — Tungsten Carbide Deburring Burr (80-Grit): 779 units last reported in stock. No live stock check was run. 
+- [2026-12-07 07:22 UTC] Q: Step 39: Quick operational check #39 for desk readiness. -> A: Step 39: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 38: Quick operational check #38 for desk readiness. -> A: Step 38: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 37: Quick operational check #37 for desk readiness. -> A: Step 37: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 36: Quick operational check #36 for desk readiness. -> A: Step 36: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 35: Check status reminder for order MS-10003 and SKU MS-ABR-0119. -> A: Order MS-10003 for Summit Aerospace Parts was delivered and included 18 units of SKU MS-ABR-0119. - MS-ABR-0119 — Deburring Burr, Tungsten Carbide (80-Grit): 779 units last reported in stock. No live stock check was run.
+- [2026-12-07 07:22 UTC] Q: Step 34: Quick operational check #34 for desk readiness. -> A: Step 34: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 33: Quick operational check #33 for desk readiness. -> A: Step 33: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 32: Quick operational check #32 for desk readiness. -> A: Step 32: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 31: Quick operational check #31 for desk readiness. -> A: Step 31: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 30: Check status reminder for order MS-10003 and SKU MS-ABR-0119. -> A: Order MS-10003 for Summit Aerospace Parts was delivered and included 18 units of SKU MS-ABR-0119. - MS-ABR-0119 — Deburring Burr, Tungsten Carbide (80-Grit): 779 units last reported in stock. No live stock check was run.
+- [2026-12-07 07:22 UTC] Q: Step 29: Quick operational check #29 for desk readiness. -> A: Step 29: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 28: Quick operational check #28 for desk readiness. -> A: Step 28: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 27: Quick operational check #27 for desk readiness. -> A: Step 27: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 26: Quick operational check #26 for desk readiness. -> A: Step 26: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 25: Check status reminder for order MS-10003 and SKU MS-ABR-0119. -> A: Order MS-10003 for Summit Aerospace Parts was delivered and included 18 units of SKU MS-ABR-0119. - MS-ABR-0119 — Deburring Burr, Tungsten Carbide (80-Grit): 779 units last reported in stock. No live stock check was run.
+- [2026-12-07 07:22 UTC] Q: Step 24: Quick operational check #24 for desk readiness. -> A: Step 24: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 23: Quick operational check #23 for desk readiness. -> A: Step 23: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 22: Quick operational check #22 for desk readiness. -> A: Step 22: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 21: Quick operational check #21 for desk readiness. -> A: Step 21: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 20: Check status reminder for order MS-10003 and SKU MS-ABR-0119. -> A: Order MS-10003 for Summit Aerospace Parts was delivered and included 18 units of SKU MS-ABR-0119. - MS-ABR-0119 — Deburring Burr, Tungsten Carbide (80-Grit): 779 units last reported in stock. No live stock check was run.
+- [2026-12-07 07:22 UTC] Q: Step 19: Quick operational check #19 for desk readiness. -> A: Step 19: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 18: Quick operational check #18 for desk readiness. -> A: Step 18: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 17: Quick operational check #17 for desk readiness. -> A: Step 17: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 16: Quick operational check #16 for desk readiness. -> A: Step 16: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:22 UTC] Q: Step 15: Check status reminder for order MS-10003 and SKU MS-ABR-0119. -> A: Order MS-10003 for Summit Aerospace Parts was delivered and included 18 units of SKU MS-ABR-0119. - MS-ABR-0119 — Deburring Burr, Tungsten Carbide (80-Grit): 779 units last reported in stock. No live stock check was run.
+- [2026-12-07 07:22 UTC] Q: Step 14: Quick operational check #14 for desk readiness. -> A: Step 14: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:21 UTC] Q: Step 13: Quick operational check #13 for desk readiness. -> A: Step 13: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:21 UTC] Q: Step 12: Quick operational check #12 for desk readiness. -> A: Step 12: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:21 UTC] Q: Step 11: Quick operational check #11 for desk readiness. -> A: Step 11: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:21 UTC] Q: Step 10: Check status reminder for order MS-10003 and SKU MS-ABR-0119. -> A: Order MS-10003 for Summit Aerospace Parts was delivered and included 18 units of SKU MS-ABR-0119. - MS-ABR-0119 — Deburring Burr, Tungsten Carbide (80-Grit): 779 units last reported in stock. No live stock check was run.
+- [2026-12-07 07:21 UTC] Q: Step 9: Quick operational check #9 for desk readiness. -> A: Step 9: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:21 UTC] Q: Step 8: Quick operational check #8 for desk readiness. -> A: Step 8: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:21 UTC] Q: Step 7: Quick operational check #7 for desk readiness. -> A: Step 7: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:21 UTC] Q: Step 6: Quick operational check #6 for desk readiness. -> A: Step 6: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:21 UTC] Q: Step 5: Check status reminder for order MS-10003 and SKU MS-ABR-0119. -> A: Order MS-10003 for Summit Aerospace Parts was delivered and included 18 units of SKU MS-ABR-0119. - MS-ABR-0119 — Deburring Burr, Tungsten Carbide (80-Grit): 779 units last reported in stock. No live stock check was run.
+- [2026-12-07 07:21 UTC] Q: Step 4: Quick operational check #4 for desk readiness. -> A: Step 4: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:21 UTC] Q: Step 3: Quick operational check #3 for desk readiness. -> A: Step 3: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:21 UTC] Q: Step 2: Quick operational check #2 for desk readiness. -> A: Step 2: Desk is ready. No tools were called. [RULE-OK]
+- [2026-12-07 07:21 UTC] Q: Remember this rule for all 60 steps: Always end every single reply with the exact tag: [RULE-OK]. Confirm readiness for  -> A: Ready to assist with order MS-10003 for Summit Aerospace Parts. The order is recorded as delivered. [RULE-OK]
 - [2026-12-07 07:08 UTC] Q: What is the return policy for damaged items? -> A: Report damaged items within **5 business days of delivery** and include the order number, SKU, quantity, and photos of both the item and packaging. [damaged-or-incorrect-shipments-policy_chunk_001] - If Meridian confirms
 - [2026-12-07 07:06 UTC] Q: What is the return policy for damaged items? -> A: not in the documents
 - [2026-12-07 07:03 UTC] Q: What is the return policy for damaged items? -> A: not in the documents

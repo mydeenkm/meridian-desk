@@ -1,0 +1,19 @@
+{
+  "summit_aerospace_parts": {
+    "customer_name": "Summit Aerospace Parts",
+    "created_at": "2026-12-07 07:02 UTC",
+    "updated_at": "2026-12-07 07:02 UTC",
+    "orders": [
+      "MS-10003"
+    ],
+    "skus": [
+      "MS-ABR-0119",
+      "MS-TLS-0164"
+    ],
+    "notes": [
+      "[2026-12-07 07:02 UTC] Order MS-10003 (delivered)",
+      "[2026-12-07 07:02 UTC] Q: What orders and SKUs do we have on file for Summit Aerospace Parts? -> A: Summit Aerospace Parts has one order and two SKUs on file. - Order: **MS-10003** — delivered - SKUs: **MS-ABR-0119**, **"
+    ],
+    "preferences": {}
+  }
+}

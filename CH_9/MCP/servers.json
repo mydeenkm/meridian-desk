@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "meridian-ops": {
+      "transport": "stdio",
+      "command": "python3",
+      "args": ["/home/mydeen0302/azure-ml/meridian-desk/CH_9/MCP/server.py"]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/home/mydeen0302/azure-ml/meridian-desk/CH_9"
+      ]
+    }
+  }
+}
